@@ -1,0 +1,719 @@
+/* ==========================================================================
+   Data Aurora — Page Layout, Background Layers, Header, Grid & Footer
+   ========================================================================== */
+
+/* Scroll progress indicator (CSS-only, inside @supports in animations.css) */
+.scroll-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3.5px;
+  z-index: 150;
+  pointer-events: none;
+  background: var(--gradient-main);
+  transform-origin: left center;
+  transform: scaleX(0);
+}
+
+/* Living aurora backdrop + perspective grid + data particles */
+.aurora-bg {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  overflow: hidden;
+  pointer-events: none;
+  background: var(--bg);
+}
+
+.aurora-blob {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(95px);
+  opacity: var(--aurora-opacity);
+  will-change: transform;
+}
+
+.aurora-blob--violet {
+  top: -14%;
+  left: -10%;
+  width: clamp(320px, 46vw, 680px);
+  height: clamp(320px, 46vw, 680px);
+  background: radial-gradient(circle, var(--violet) 0%, transparent 72%);
+}
+
+.aurora-blob--cyan {
+  top: 18%;
+  right: -12%;
+  width: clamp(300px, 42vw, 640px);
+  height: clamp(300px, 42vw, 640px);
+  background: radial-gradient(circle, var(--cyan) 0%, transparent 72%);
+}
+
+.aurora-blob--pink {
+  bottom: -18%;
+  left: 22%;
+  width: clamp(320px, 48vw, 720px);
+  height: clamp(320px, 48vw, 720px);
+  background: radial-gradient(circle, var(--pink) 0%, transparent 72%);
+}
+
+.perspective-grid {
+  position: absolute;
+  inset: 0;
+  perspective: 420px;
+  overflow: hidden;
+  mask-image: linear-gradient(to bottom, transparent 0%, transparent 18%, rgba(0, 0, 0, 0.78) 44%, rgba(0, 0, 0, 0.98) 78%, transparent 100%);
+  -webkit-mask-image: linear-gradient(to bottom, transparent 0%, transparent 18%, rgba(0, 0, 0, 0.78) 44%, rgba(0, 0, 0, 0.98) 78%, transparent 100%);
+}
+
+/* Glowing horizon line where the 3D floor meets depth */
+.perspective-grid::after {
+  content: "";
+  position: absolute;
+  left: -10%;
+  right: -10%;
+  top: 40%;
+  height: 2px;
+  background: linear-gradient(90deg, transparent 0%, var(--violet) 22%, var(--cyan) 50%, var(--pink) 78%, transparent 100%);
+  box-shadow: 0 0 38px 10px var(--horizon-glow);
+  opacity: 0.75;
+}
+
+.perspective-grid::before {
+  content: "";
+  position: absolute;
+  left: -45%;
+  right: -45%;
+  top: 32%;
+  bottom: -65%;
+  background-image:
+    linear-gradient(to right, var(--grid-line) 1.5px, transparent 1.5px),
+    linear-gradient(to bottom, var(--grid-line-alt) 1.5px, transparent 1.5px);
+  background-size: 64px 64px;
+  transform: rotateX(68deg) translateY(0) translateZ(0);
+  transform-origin: center top;
+  will-change: transform;
+}
+
+/* Floating 3D Geometric Depth Layer in Background */
+.bg-3d-shapes {
+  position: absolute;
+  inset: 0;
+  perspective: 900px;
+  overflow: hidden;
+  opacity: var(--geo-opacity);
+}
+
+.bg-cube {
+  --bg-c: 44px;
+  position: absolute;
+  width: 88px;
+  height: 88px;
+  transform-style: preserve-3d;
+}
+
+.bg-cube--left {
+  top: 22%;
+  left: 5%;
+}
+
+.bg-cube--right {
+  bottom: 20%;
+  right: 6%;
+  --bg-c: 34px;
+  width: 68px;
+  height: 68px;
+}
+
+.bg-cube span {
+  position: absolute;
+  inset: 0;
+  border-radius: 10px;
+  border: 1.5px solid var(--bg-cube-color, var(--cyan));
+  background: color-mix(in srgb, var(--bg-cube-color, var(--cyan)) 7%, transparent);
+  box-shadow: inset 0 0 22px color-mix(in srgb, var(--bg-cube-color, var(--cyan)) 18%, transparent),
+              0 0 18px color-mix(in srgb, var(--bg-cube-color, var(--cyan)) 22%, transparent);
+}
+
+.bg-cube span:nth-child(1) { transform: translateZ(var(--bg-c)); }
+.bg-cube span:nth-child(2) { transform: rotateY(180deg) translateZ(var(--bg-c)); }
+.bg-cube span:nth-child(3) { transform: rotateY(90deg) translateZ(var(--bg-c)); }
+.bg-cube span:nth-child(4) { transform: rotateY(-90deg) translateZ(var(--bg-c)); }
+.bg-cube span:nth-child(5) { transform: rotateX(90deg) translateZ(var(--bg-c)); }
+.bg-cube span:nth-child(6) { transform: rotateX(-90deg) translateZ(var(--bg-c)); }
+
+.bg-ring {
+  position: absolute;
+  border-radius: 50%;
+  border: 2px solid transparent;
+  transform-style: preserve-3d;
+}
+
+.bg-ring--top {
+  width: 240px;
+  height: 240px;
+  top: 10%;
+  right: 22%;
+  border-top-color: var(--cyan);
+  border-right-color: var(--violet);
+  box-shadow: 0 0 32px color-mix(in srgb, var(--cyan) 28%, transparent);
+}
+
+.bg-ring--bottom {
+  width: 280px;
+  height: 280px;
+  bottom: 8%;
+  left: 16%;
+  border-bottom-color: var(--pink);
+  border-left-color: var(--amber);
+  border-style: dashed;
+  box-shadow: 0 0 28px color-mix(in srgb, var(--pink) 24%, transparent);
+}
+
+/* Full-page 3D sweeping aurora light curtains */
+.aurora-beam {
+  position: absolute;
+  top: -30%;
+  width: clamp(220px, 34vw, 520px);
+  height: 165%;
+  filter: blur(60px);
+  opacity: var(--beam-opacity);
+  transform-origin: center center;
+  will-change: transform, opacity;
+}
+
+.aurora-beam--one {
+  left: 10%;
+  background: linear-gradient(180deg, transparent 0%, var(--cyan) 32%, var(--violet) 68%, transparent 100%);
+  transform: rotate(22deg);
+}
+
+.aurora-beam--two {
+  right: 8%;
+  background: linear-gradient(180deg, transparent 0%, var(--pink) 30%, var(--violet) 64%, transparent 100%);
+  transform: rotate(-24deg);
+}
+
+/* Full-page 3D ceiling grid (completes the spatial tunnel feel) */
+.perspective-ceiling {
+  position: absolute;
+  inset: 0;
+  perspective: 420px;
+  overflow: hidden;
+  mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.58) 0%, rgba(0, 0, 0, 0.22) 22%, transparent 40%);
+  -webkit-mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.58) 0%, rgba(0, 0, 0, 0.22) 22%, transparent 40%);
+}
+
+.perspective-ceiling::before {
+  content: "";
+  position: absolute;
+  left: -45%;
+  right: -45%;
+  top: -55%;
+  bottom: 58%;
+  background-image:
+    linear-gradient(to right, var(--grid-line-alt) 1.5px, transparent 1.5px),
+    linear-gradient(to bottom, var(--grid-line) 1.5px, transparent 1.5px);
+  background-size: 64px 64px;
+  transform: rotateX(-68deg) translateY(0) translateZ(0);
+  transform-origin: center bottom;
+  will-change: transform;
+}
+
+/* Giant full-viewport tilted 3D orbital halos */
+.bg-orbit-giant {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  border-radius: 50%;
+  border: 1.5px solid transparent;
+  transform-style: preserve-3d;
+  pointer-events: none;
+}
+
+.bg-orbit-giant--one {
+  width: min(110vw, 1180px);
+  height: min(110vw, 1180px);
+  margin-left: calc(min(110vw, 1180px) / -2);
+  margin-top: calc(min(110vw, 1180px) / -2);
+  border-top-color: color-mix(in srgb, var(--cyan) 52%, transparent);
+  border-bottom-color: color-mix(in srgb, var(--violet) 46%, transparent);
+  box-shadow: 0 0 42px color-mix(in srgb, var(--cyan) 20%, transparent);
+}
+
+.bg-orbit-giant--two {
+  width: min(92vw, 940px);
+  height: min(92vw, 940px);
+  margin-left: calc(min(92vw, 940px) / -2);
+  margin-top: calc(min(92vw, 940px) / -2);
+  border-left-color: color-mix(in srgb, var(--pink) 50%, transparent);
+  border-right-color: color-mix(in srgb, var(--amber) 42%, transparent);
+  box-shadow: 0 0 36px color-mix(in srgb, var(--pink) 18%, transparent);
+}
+
+.bg-orbit-giant--three {
+  width: min(68vw, 680px);
+  height: min(68vw, 680px);
+  margin-left: calc(min(68vw, 680px) / -2);
+  margin-top: calc(min(68vw, 680px) / -2);
+  border-top-color: color-mix(in srgb, var(--mint) 48%, transparent);
+  border-bottom-color: color-mix(in srgb, var(--pink) 36%, transparent);
+  border-style: dashed;
+}
+
+/* Rising luminous data-stream streaks across the viewport */
+.data-streams {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  opacity: var(--stream-opacity);
+}
+
+.data-stream {
+  position: absolute;
+  bottom: -28%;
+  left: var(--s-x, 50%);
+  width: 2px;
+  height: var(--s-h, 160px);
+  border-radius: var(--radius-pill);
+  background: linear-gradient(to top, transparent 0%, var(--s-color, var(--cyan)) 55%, rgba(255, 255, 255, 0.85) 100%);
+  box-shadow: 0 0 12px var(--s-color, var(--cyan));
+  will-change: transform, opacity;
+}
+
+/* Dense Pure-CSS 3D Starfield / Glowing Data Points (zero extra DOM bloat) */
+.starfield {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  opacity: var(--particle-opacity);
+}
+
+.star-layer {
+  position: absolute;
+  top: 0;
+  left: 0;
+  border-radius: 50%;
+  background: transparent;
+}
+
+.star-layer--cyan {
+  width: 3px;
+  height: 3px;
+  box-shadow:
+    8vw 18vh 6px #22D3EE, 14vw 72vh 4px #22D3EE, 19vw 46vh 5px #22D3EE, 25vw 84vh 6px #22D3EE,
+    31vw 34vh 4px #22D3EE, 36vw 62vh 6px #22D3EE, 42vw 78vh 5px #22D3EE, 48vw 26vh 4px #22D3EE,
+    54vw 68vh 7px #22D3EE, 60vw 44vh 5px #22D3EE, 66vw 82vh 6px #22D3EE, 72vw 30vh 4px #22D3EE,
+    78vw 58vh 7px #22D3EE, 84vw 76vh 5px #22D3EE, 90vw 24vh 6px #22D3EE, 95vw 64vh 5px #22D3EE,
+    5vw 88vh 5px #22D3EE, 46vw 90vh 4px #22D3EE, 63vw 16vh 5px #22D3EE, 87vw 42vh 4px #22D3EE;
+}
+
+.star-layer--violet {
+  width: 3.5px;
+  height: 3.5px;
+  box-shadow:
+    6vw 52vh 6px #957BFF, 12vw 28vh 5px #957BFF, 22vw 66vh 6px #957BFF, 29vw 18vh 5px #957BFF,
+    35vw 86vh 7px #957BFF, 44vw 54vh 5px #957BFF, 51vw 76vh 6px #957BFF, 58vw 22vh 4px #957BFF,
+    64vw 60vh 6px #957BFF, 70vw 88vh 5px #957BFF, 76vw 38vh 7px #957BFF, 82vw 66vh 5px #957BFF,
+    88vw 50vh 6px #957BFF, 94vw 80vh 5px #957BFF, 16vw 92vh 5px #957BFF, 69vw 14vh 4px #957BFF;
+}
+
+.star-layer--accent {
+  width: 4px;
+  height: 4px;
+  box-shadow:
+    10vw 64vh 7px #FF5CA8, 24vw 58vh 6px #FFC857, 38vw 72vh 7px #FF5CA8, 49vw 84vh 6px #34D399,
+    57vw 50vh 6px #FF5CA8, 67vw 74vh 7px #FFC857, 74vw 84vh 6px #34D399, 80vw 48vh 7px #FF5CA8,
+    92vw 70vh 6px #34D399, 17vw 78vh 6px #34D399, 41vw 24vh 5px #FFC857, 85vw 18vh 5px #FF5CA8;
+}
+
+/* Inline SVG ambient constellation network spanning background */
+.bg-network {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0.42;
+  pointer-events: none;
+}
+
+/* Solid-translucent tumbling 3D mini glass cubes (matching reference depth) */
+.bg-cube--mid {
+  bottom: 14%;
+  left: 40%;
+  --bg-c: 26px;
+  width: 52px;
+  height: 52px;
+}
+
+.bg-cube--upper {
+  top: 48%;
+  right: 34%;
+  --bg-c: 20px;
+  width: 40px;
+  height: 40px;
+}
+
+.bg-cube span {
+  background: color-mix(in srgb, var(--bg-cube-color, var(--cyan)) 22%, transparent);
+  backdrop-filter: blur(2px);
+}
+
+/* Glowing horizon dome + expanding concentric pulse waves */
+.horizon-dome {
+  position: absolute;
+  left: 50%;
+  top: 40%;
+  width: min(110vw, 1100px);
+  height: min(60vh, 520px);
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+  background: radial-gradient(
+    ellipse at center,
+    color-mix(in srgb, var(--cyan) 22%, transparent) 0%,
+    color-mix(in srgb, var(--violet) 16%, transparent) 38%,
+    transparent 70%
+  );
+  pointer-events: none;
+}
+
+.horizon-pulse {
+  position: absolute;
+  left: 50%;
+  top: 40%;
+  border-radius: 50%;
+  border: 1.5px solid color-mix(in srgb, var(--cyan) 44%, transparent);
+  box-shadow: 0 0 28px color-mix(in srgb, var(--cyan) 22%, transparent);
+  pointer-events: none;
+}
+
+.horizon-pulse--one {
+  width: min(62vw, 620px);
+  height: min(26vw, 240px);
+}
+
+.horizon-pulse--two {
+  width: min(88vw, 900px);
+  height: min(36vw, 330px);
+  border-color: color-mix(in srgb, var(--pink) 38%, transparent);
+  box-shadow: 0 0 32px color-mix(in srgb, var(--pink) 20%, transparent);
+}
+
+.particles {
+  position: absolute;
+  inset: 0;
+  opacity: var(--particle-opacity);
+}
+
+.particle {
+  position: absolute;
+  border-radius: 50%;
+  width: var(--p-size, 4px);
+  height: var(--p-size, 4px);
+  left: var(--p-x, 50%);
+  top: var(--p-y, 50%);
+  background: var(--p-color, var(--cyan));
+  box-shadow: 0 0 10px var(--p-color, var(--cyan));
+}
+
+/* Main container */
+.container {
+  width: min(100% - 2rem, var(--container-max));
+  margin-inline: auto;
+}
+
+.section {
+  position: relative;
+  padding-block: var(--space-section);
+}
+
+.section-header {
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+  margin-bottom: clamp(2rem, 4vw, 3rem);
+  max-width: 720px;
+}
+
+.section-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  font-family: var(--font-mono);
+  font-size: 0.82rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--cyan);
+}
+
+.section-eyebrow::before {
+  content: "";
+  width: 24px;
+  height: 2px;
+  border-radius: var(--radius-pill);
+  background: var(--gradient-main);
+}
+
+.section-lead {
+  font-size: clamp(0.98rem, 1.3vw, 1.08rem);
+  color: var(--muted);
+}
+
+/* Sticky Glass Navigation Header */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  min-height: var(--header-height);
+  display: flex;
+  align-items: center;
+  background: var(--surface-glass-strong);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border-bottom: 1px solid var(--border-subtle);
+  transition: background-color 0.35s ease, border-color 0.35s ease;
+}
+
+.nav-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  position: relative;
+  width: 100%;
+  padding-block: 0.65rem;
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.05rem;
+  color: var(--text);
+  white-space: nowrap;
+}
+
+.brand:hover {
+  color: var(--text);
+}
+
+.brand-mark {
+  width: 34px;
+  height: 34px;
+  border-radius: 10px;
+  display: grid;
+  place-items: center;
+  background: var(--btn-gradient);
+  color: var(--on-gradient);
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  font-weight: 700;
+  box-shadow: var(--shadow-glow-violet);
+  flex-shrink: 0;
+}
+
+.brand-text span {
+  color: var(--cyan);
+}
+
+.nav-controls {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+}
+
+/* Mobile-first collapsible navigation drawer */
+.nav-links {
+  position: absolute;
+  top: calc(100% + 0.6rem);
+  left: 0;
+  right: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  padding: 0.9rem;
+  border-radius: var(--radius-md);
+  background: var(--surface-glass-strong);
+  backdrop-filter: blur(22px);
+  -webkit-backdrop-filter: blur(22px);
+  border: 1px solid var(--border-subtle);
+  box-shadow: var(--shadow-card);
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(-10px) scale(0.98);
+  transition: opacity 0.25s ease, transform 0.25s ease, visibility 0.25s ease;
+  z-index: 90;
+}
+
+#nav-toggle:checked ~ .nav-links {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0) scale(1);
+}
+
+.nav-links a {
+  display: block;
+  padding: 0.62rem 0.9rem;
+  border-radius: var(--radius-sm);
+  font-family: var(--font-display);
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--text);
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.nav-links a:hover,
+.nav-links a:focus-visible {
+  background: var(--chip-bg);
+  color: var(--cyan);
+}
+
+/* Hero Layout (mobile-first stacked) */
+.hero {
+  padding-top: clamp(2.5rem, 6vw, 4.75rem);
+  padding-bottom: clamp(2.5rem, 5vw, 4.25rem);
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: clamp(2rem, 5vw, 3.5rem);
+  align-items: center;
+}
+
+.hero-content {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.hero-badges {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.65rem;
+}
+
+.hero-visual-panel {
+  position: relative;
+  display: grid;
+  place-items: center;
+  padding: 1.5rem 1rem 1.2rem;
+  min-height: 290px;
+}
+
+/* Highlight Metrics Strip */
+.highlights {
+  padding-block: 1rem clamp(2.5rem, 5vw, 4rem);
+}
+
+.highlights-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+}
+
+/* Experience Timeline Layout */
+.timeline {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  padding-left: 2rem;
+}
+
+.timeline::before {
+  content: "";
+  position: absolute;
+  top: 0.5rem;
+  bottom: 0.5rem;
+  left: 0.62rem;
+  width: 2.5px;
+  border-radius: var(--radius-pill);
+  background: linear-gradient(to bottom, var(--violet), var(--cyan), var(--pink));
+  opacity: 0.7;
+}
+
+/* Skills Layout */
+.skills-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.25rem;
+}
+
+/* Projects Grid (mobile-first single column) */
+.projects-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+}
+
+/* Certifications Grid */
+.certs-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.2rem;
+}
+
+/* Education Grid */
+.edu-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.25rem;
+}
+
+/* Contact Card Layout */
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.25rem;
+}
+
+/* Footer */
+.site-footer {
+  position: relative;
+  border-top: 1px solid var(--border-subtle);
+  background: var(--surface-glass-strong);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  padding-block: 2rem;
+}
+
+.footer-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 0.85rem;
+}
+
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.footer-links a {
+  display: inline-block;
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 0.92rem;
+  color: var(--muted);
+  transition: color 0.22s ease, transform 0.22s ease;
+}
+
+.footer-links a:hover,
+.footer-links a:focus-visible {
+  color: var(--cyan);
+  transform: translateY(-2px);
+}
+
+.footer-copy {
+  font-size: 0.86rem;
+  color: var(--muted);
+}

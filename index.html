@@ -1,0 +1,1760 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kshitij Shankar — Data Analyst Portfolio</title>
+  <meta name="description" content="Data Analyst portfolio for Kshitij Shankar, a Computer Science graduate from VIT turning operational and business data into clear insights with SQL, Python and Power BI." />
+  <meta name="theme-color" content="#0B1020" />
+
+  <!-- Open Graph Metadata -->
+  <meta property="og:title" content="Kshitij Shankar — Data Analyst Portfolio" />
+  <meta property="og:description" content="Interactive CSS-only analytics portfolio showcasing 13 projects across Power BI, SQL, Python, Web, R and C++." />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="en_IN" />
+
+  <!-- Inline SVG Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%237C5CFF'/%3E%3Cstop offset='50%25' stop-color='%2322D3EE'/%3E%3Cstop offset='100%25' stop-color='%23FF5CA8'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='%230B1020'/%3E%3Crect x='4' y='4' width='56' height='56' rx='13' fill='none' stroke='url(%23g)' stroke-width='4'/%3E%3Cpath d='M16 42 L24 30 L34 36 L48 20' fill='none' stroke='%2322D3EE' stroke-width='4.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='16' cy='42' r='3.5' fill='%237C5CFF'/%3E%3Ccircle cx='24' cy='30' r='3.5' fill='%2322D3EE'/%3E%3Ccircle cx='34' cy='36' r='3.5' fill='%23FF5CA8'/%3E%3Ccircle cx='48' cy='20' r='3.5' fill='%2334D399'/%3E%3C/svg%3E" />
+
+  <!-- Google Fonts (only permitted external resource) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+
+  <!-- Pure CSS Stylesheets -->
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/layout.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body id="top">
+  <!-- Skip Link -->
+  <a href="#main" class="skip-link">Skip to main content</a>
+
+  <!-- CSS Scroll Progress Bar -->
+  <div class="scroll-progress" aria-hidden="true"></div>
+
+  <!-- Living Aurora Backdrop + Perspective Grid + Floating Data Points -->
+  <div class="aurora-bg" aria-hidden="true">
+    <div class="aurora-blob aurora-blob--violet"></div>
+    <div class="aurora-blob aurora-blob--cyan"></div>
+    <div class="aurora-blob aurora-blob--pink"></div>
+    <div class="aurora-beam aurora-beam--one"></div>
+    <div class="aurora-beam aurora-beam--two"></div>
+    <div class="perspective-ceiling"></div>
+    <div class="perspective-grid"></div>
+    <div class="bg-3d-shapes">
+      <div class="bg-orbit-giant bg-orbit-giant--one"></div>
+      <div class="bg-orbit-giant bg-orbit-giant--two"></div>
+      <div class="bg-orbit-giant bg-orbit-giant--three"></div>
+      <div class="bg-cube bg-cube--left" style="--bg-cube-color: var(--cyan);">
+        <span></span><span></span><span></span><span></span><span></span><span></span>
+      </div>
+      <div class="bg-cube bg-cube--right" style="--bg-cube-color: var(--pink);">
+        <span></span><span></span><span></span><span></span><span></span><span></span>
+      </div>
+      <div class="bg-cube bg-cube--mid" style="--bg-cube-color: var(--mint);">
+        <span></span><span></span><span></span><span></span><span></span><span></span>
+      </div>
+      <div class="bg-cube bg-cube--upper" style="--bg-cube-color: var(--amber);">
+        <span></span><span></span><span></span><span></span><span></span><span></span>
+      </div>
+      <div class="bg-ring bg-ring--top"></div>
+      <div class="bg-ring bg-ring--bottom"></div>
+    </div>
+    <svg class="bg-network" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <path d="M90 760 L260 640 L430 710 L620 560 L820 620 L1020 480 L1210 580 L1370 430" fill="none" stroke="rgba(34,211,238,0.28)" stroke-width="1.3" />
+      <path d="M260 640 L310 500 L520 440 L620 560 M820 620 L920 750 L1140 700 L1210 580" fill="none" stroke="rgba(124,92,255,0.26)" stroke-width="1.1" stroke-dasharray="5 5" />
+      <circle cx="260" cy="640" r="3.5" fill="#22D3EE" />
+      <circle cx="430" cy="710" r="3" fill="#FF5CA8" />
+      <circle cx="620" cy="560" r="4" fill="#957BFF" />
+      <circle cx="820" cy="620" r="3.5" fill="#34D399" />
+      <circle cx="1020" cy="480" r="4" fill="#22D3EE" />
+      <circle cx="1210" cy="580" r="3.5" fill="#FFC857" />
+      <circle cx="920" cy="750" r="3" fill="#FF5CA8" />
+    </svg>
+    <div class="starfield">
+      <div class="star-layer star-layer--cyan"></div>
+      <div class="star-layer star-layer--violet"></div>
+      <div class="star-layer star-layer--accent"></div>
+    </div>
+    <div class="data-streams">
+      <span class="data-stream" style="--s-x: 8%;  --s-h: 170px; --s-color: var(--cyan);   --s-dur: 8.5s; --s-delay: -1.5s;"></span>
+      <span class="data-stream" style="--s-x: 19%; --s-h: 120px; --s-color: var(--violet); --s-dur: 10.5s; --s-delay: -4.2s;"></span>
+      <span class="data-stream" style="--s-x: 31%; --s-h: 210px; --s-color: var(--pink);   --s-dur: 9.2s; --s-delay: -6.8s;"></span>
+      <span class="data-stream" style="--s-x: 44%; --s-h: 140px; --s-color: var(--mint);   --s-dur: 11.4s; --s-delay: -2.4s;"></span>
+      <span class="data-stream" style="--s-x: 56%; --s-h: 185px; --s-color: var(--cyan);   --s-dur: 8.8s; --s-delay: -5.1s;"></span>
+      <span class="data-stream" style="--s-x: 68%; --s-h: 130px; --s-color: var(--amber);  --s-dur: 10.2s; --s-delay: -7.7s;"></span>
+      <span class="data-stream" style="--s-x: 81%; --s-h: 195px; --s-color: var(--violet); --s-dur: 9.6s; --s-delay: -3.3s;"></span>
+      <span class="data-stream" style="--s-x: 92%; --s-h: 155px; --s-color: var(--pink);   --s-dur: 11.0s; --s-delay: -8.9s;"></span>
+    </div>
+    <div class="horizon-dome"></div>
+    <div class="horizon-pulse horizon-pulse--one"></div>
+    <div class="horizon-pulse horizon-pulse--two"></div>
+    <div class="particles">
+      <span class="particle" style="--p-x: 6%;  --p-y: 22%; --p-size: 4px; --p-color: var(--cyan);   --p-dur: 11s; --p-delay: -1s;"></span>
+      <span class="particle" style="--p-x: 14%; --p-y: 68%; --p-size: 3px; --p-color: var(--violet); --p-dur: 14s; --p-delay: -4s;"></span>
+      <span class="particle" style="--p-x: 21%; --p-y: 42%; --p-size: 5px; --p-color: var(--pink);   --p-dur: 12s; --p-delay: -6s;"></span>
+      <span class="particle" style="--p-x: 29%; --p-y: 80%; --p-size: 3px; --p-color: var(--mint);   --p-dur: 13s; --p-delay: -2s;"></span>
+      <span class="particle" style="--p-x: 37%; --p-y: 18%; --p-size: 4px; --p-color: var(--amber);  --p-dur: 10s; --p-delay: -5s;"></span>
+      <span class="particle" style="--p-x: 45%; --p-y: 55%; --p-size: 3px; --p-color: var(--cyan);   --p-dur: 15s; --p-delay: -8s;"></span>
+      <span class="particle" style="--p-x: 52%; --p-y: 28%; --p-size: 5px; --p-color: var(--violet); --p-dur: 12s; --p-delay: -3s;"></span>
+      <span class="particle" style="--p-x: 61%; --p-y: 74%; --p-size: 4px; --p-color: var(--pink);   --p-dur: 14s; --p-delay: -7s;"></span>
+      <span class="particle" style="--p-x: 68%; --p-y: 36%; --p-size: 3px; --p-color: var(--mint);   --p-dur: 11s; --p-delay: -4s;"></span>
+      <span class="particle" style="--p-x: 75%; --p-y: 88%; --p-size: 4px; --p-color: var(--cyan);   --p-dur: 13s; --p-delay: -9s;"></span>
+      <span class="particle" style="--p-x: 82%; --p-y: 20%; --p-size: 5px; --p-color: var(--amber);  --p-dur: 12s; --p-delay: -2s;"></span>
+      <span class="particle" style="--p-x: 89%; --p-y: 62%; --p-size: 3px; --p-color: var(--violet); --p-dur: 14s; --p-delay: -5s;"></span>
+      <span class="particle" style="--p-x: 94%; --p-y: 40%; --p-size: 4px; --p-color: var(--pink);   --p-dur: 11s; --p-delay: -7s;"></span>
+      <span class="particle" style="--p-x: 11%; --p-y: 90%; --p-size: 3px; --p-color: var(--cyan);   --p-dur: 16s; --p-delay: -10s;"></span>
+      <span class="particle" style="--p-x: 41%; --p-y: 86%; --p-size: 4px; --p-color: var(--violet); --p-dur: 13s; --p-delay: -6s;"></span>
+      <span class="particle" style="--p-x: 58%; --p-y: 12%; --p-size: 3px; --p-color: var(--mint);   --p-dur: 12s; --p-delay: -3s;"></span>
+      <span class="particle" style="--p-x: 73%; --p-y: 48%; --p-size: 4px; --p-color: var(--pink);   --p-dur: 15s; --p-delay: -11s;"></span>
+      <span class="particle" style="--p-x: 24%; --p-y: 14%; --p-size: 3px; --p-color: var(--cyan);   --p-dur: 10s; --p-delay: -4s;"></span>
+    </div>
+  </div>
+
+  <!-- Sticky Glass Navigation Header -->
+  <header class="site-header">
+    <div class="container nav-bar">
+      <!-- CSS-only mobile hamburger checkbox -->
+      <input type="checkbox" id="nav-toggle" class="sr-only" aria-label="Toggle navigation menu" />
+
+      <a href="#top" class="brand" aria-label="Kshitij Shankar home">
+        <span class="brand-mark" aria-hidden="true">KS</span>
+        <span class="brand-text">Kshitij <span>Shankar</span></span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#certifications">Certifications</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav-controls">
+        <!-- CSS-only Pause / Play animations toggle -->
+        <input type="checkbox" id="anim-toggle" class="sr-only" aria-label="Pause or play page animations" />
+        <label for="anim-toggle" class="anim-toggle-label" title="Pause or play animations">
+          <span class="anim-dot" aria-hidden="true"></span>
+          <span class="anim-label-pause">Pause<span class="anim-word-extra"> animations</span></span>
+          <span class="anim-label-play">Play<span class="anim-word-extra"> animations</span></span>
+        </label>
+
+        <!-- CSS-only dark/light theme checkbox -->
+        <input type="checkbox" id="theme-toggle" class="sr-only" aria-label="Switch between dark and light theme" />
+        <label for="theme-toggle" class="theme-toggle-label" title="Toggle dark and light theme">
+          <span class="theme-thumb" aria-hidden="true"></span>
+          <svg class="theme-icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z" />
+          </svg>
+          <svg class="theme-icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4" />
+            <path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" />
+          </svg>
+        </label>
+
+        <label for="nav-toggle" class="nav-toggle-label" aria-hidden="true">
+          <span class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+          </span>
+        </label>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ==================== HERO ==================== -->
+    <section id="about" class="hero" aria-label="Introduction">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="hero-badges">
+            <span class="pill">
+              <span class="pill-dot" aria-hidden="true"></span>
+              Data Analyst Portfolio
+            </span>
+            <span class="pill">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z" />
+                <circle cx="12" cy="10" r="3" />
+              </svg>
+              Bangalore, India
+            </span>
+          </div>
+
+          <p class="hero-kicker mono">Hello, I'm</p>
+          <h1 class="gradient-text">Kshitij Shankar</h1>
+
+          <div class="hero-typing">
+            <span class="sr-only">Data Analyst, SQL Developer, Power BI Dashboard Builder, Python Data Explorer</span>
+            <span class="typing-prefix" aria-hidden="true">&gt;_</span>
+            <span class="typing-stack" aria-hidden="true">
+              <span class="typing-word typing-word--1">Data Analyst</span>
+              <span class="typing-word typing-word--2">SQL Developer</span>
+              <span class="typing-word typing-word--3">Power BI Dashboard Builder</span>
+              <span class="typing-word typing-word--4">Python Data Explorer</span>
+            </span>
+          </div>
+
+          <p class="hero-summary">
+            Computer Science graduate from VIT who turns operational and business data into clear insights with SQL, Python and Power BI.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="3" y="3" width="7" height="7" rx="1" />
+                <rect x="14" y="3" width="7" height="7" rx="1" />
+                <rect x="3" y="14" width="7" height="7" rx="1" />
+                <rect x="14" y="14" width="7" height="7" rx="1" />
+              </svg>
+              View Projects
+            </a>
+            <a href="assets/Kshitij_Shankar_Resume.pdf" class="btn btn-secondary" download>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                <polyline points="7 10 12 15 17 10" />
+                <line x1="12" y1="15" x2="12" y2="3" />
+              </svg>
+              Download Resume
+            </a>
+            <a href="#contact" class="btn btn-secondary">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="4" width="20" height="16" rx="2" />
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+              </svg>
+              Contact Me
+            </a>
+          </div>
+
+          <div class="hero-inline-links">
+            <a href="mailto:kshitijshankar6@gmail.com" class="hero-inline-link" style="--il-color: var(--cyan);">
+              <span class="inline-dot" aria-hidden="true"></span>
+              kshitijshankar6@gmail.com
+            </a>
+            <a href="https://www.linkedin.com/in/kshitij-shankar-98a224203/" class="hero-inline-link" style="--il-color: var(--violet-text);" target="_blank" rel="noopener noreferrer">
+              <span class="inline-dot" aria-hidden="true"></span>
+              LinkedIn Profile
+            </a>
+            <a href="https://github.com/kshitijshankar" class="hero-inline-link" style="--il-color: var(--mint);" target="_blank" rel="noopener noreferrer">
+              <span class="inline-dot" aria-hidden="true"></span>
+              GitHub
+            </a>
+          </div>
+        </div>
+
+        <!-- Hero 3D Interactive Scene with Floating Glass Metric Badges -->
+        <div class="hero-visual-panel">
+          <div class="hero-visual-stage">
+            <div class="glass-card hero-scene-card">
+              <img class="hero-profile-bg" src="assets/profile.png" alt="Kshitij Shankar" width="440" height="520" />
+              <div class="hero-profile-scrim" aria-hidden="true"></div>
+              <div class="hero-face-clear" aria-hidden="true"></div>
+              <div class="hero-anim-dock">
+                <div class="scene-stage" aria-label="3D rotating analytics stack cube featuring SQL, Python, Power BI, DAX, Excel and Tableau">
+                  <div class="scene-3d" aria-hidden="true">
+                    <div class="orbit-ring orbit-ring--one"></div>
+                    <div class="orbit-ring orbit-ring--two"></div>
+                    <div class="cube">
+                      <div class="cube-face cube-face--front">SQL</div>
+                      <div class="cube-face cube-face--back">Python</div>
+                      <div class="cube-face cube-face--right">Power BI</div>
+                      <div class="cube-face cube-face--left">DAX</div>
+                      <div class="cube-face cube-face--top">Excel</div>
+                      <div class="cube-face cube-face--bottom">Tableau</div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Decorative 3D Isometric Bar Chart (Explicitly labeled decoration, no numbers) -->
+                <div class="iso-widget">
+                  <div class="iso-chart" aria-hidden="true">
+                    <span class="iso-bar" style="--bar-h: 28px; --bar-color: var(--violet); --bar-delay: 0.05s;"></span>
+                    <span class="iso-bar" style="--bar-h: 48px; --bar-color: var(--cyan);   --bar-delay: 0.14s;"></span>
+                    <span class="iso-bar" style="--bar-h: 36px; --bar-color: var(--pink);   --bar-delay: 0.22s;"></span>
+                    <span class="iso-bar" style="--bar-h: 62px; --bar-color: var(--amber);  --bar-delay: 0.30s;"></span>
+                    <span class="iso-bar" style="--bar-h: 44px; --bar-color: var(--mint);   --bar-delay: 0.38s;"></span>
+                    <span class="iso-bar" style="--bar-h: 70px; --bar-color: var(--cyan);   --bar-delay: 0.46s;"></span>
+                  </div>
+                  <p class="iso-caption">Decorative 3D chart · no data values</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Floating 3D Stat Badges (strictly factual from Kshitij's portfolio) -->
+            <div class="hero-float-badges" aria-label="Key portfolio metrics">
+              <div class="hero-float-badge hero-float-badge--tl" style="--fb-accent: var(--mint);">
+                <span class="fb-dot" aria-hidden="true"></span>
+                <div class="fb-text">
+                  <strong>13 Projects</strong>
+                  <span>6 Tech Categories</span>
+                </div>
+              </div>
+              <div class="hero-float-badge hero-float-badge--tr" style="--fb-accent: var(--cyan);">
+                <span class="fb-dot" aria-hidden="true"></span>
+                <div class="fb-text">
+                  <strong>Power BI</strong>
+                  <span>SQL · DAX · Python</span>
+                </div>
+              </div>
+              <div class="hero-float-badge hero-float-badge--bl" style="--fb-accent: var(--violet-text);">
+                <span class="fb-dot" aria-hidden="true"></span>
+                <div class="fb-text">
+                  <strong>30,000 Records</strong>
+                  <span>Healthcare Analysis</span>
+                </div>
+              </div>
+              <div class="hero-float-badge hero-float-badge--br" style="--fb-accent: var(--pink);">
+                <span class="fb-dot" aria-hidden="true"></span>
+                <div class="fb-text">
+                  <strong>89.2% Accuracy</strong>
+                  <span>IMDb Sentiment</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== HIGHLIGHT TILES ==================== -->
+    <section class="highlights" aria-label="Portfolio highlights">
+      <div class="container highlights-grid reveal">
+        <div class="glass-card tilt-card highlight-tile" style="--tile-accent: var(--violet-text);">
+          <span class="highlight-value">13</span>
+          <span class="highlight-label">Projects</span>
+          <span class="highlight-sub">SQL, Python, Power BI, Web, R &amp; C++</span>
+        </div>
+        <div class="glass-card tilt-card highlight-tile" style="--tile-accent: var(--cyan);">
+          <span class="highlight-value">30,000</span>
+          <span class="highlight-label">Patient records analyzed</span>
+          <span class="highlight-sub">Healthcare project</span>
+        </div>
+        <div class="glass-card tilt-card highlight-tile" style="--tile-accent: var(--mint);">
+          <span class="highlight-value">89.2%</span>
+          <span class="highlight-label">Model accuracy</span>
+          <span class="highlight-sub">IMDb sentiment analysis</span>
+        </div>
+        <div class="glass-card tilt-card highlight-tile" style="--tile-accent: var(--amber);">
+          <span class="highlight-value">7.80</span>
+          <span class="highlight-label">CGPA, B.Tech CSE</span>
+          <span class="highlight-sub">VIT Vellore</span>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ==================== EXPERIENCE ==================== -->
+    <section id="experience" class="section reveal">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Career Timeline</span>
+          <h2>Work <span class="gradient-text">Experience</span></h2>
+          <p class="section-lead">Newest roles first. Select any position to expand or collapse key responsibilities.</p>
+        </div>
+
+        <div class="timeline">
+          <!-- Role 1 -->
+          <div class="timeline-item" style="--node-color: var(--cyan);">
+            <span class="timeline-node" aria-hidden="true"></span>
+            <details class="glass-card tilt-card exp-card" open>
+              <summary class="accordion-summary">
+                <div class="exp-heading">
+                  <h3>Advisor-1, Technical Support, Data Analysis &amp; Operations</h3>
+                  <div class="exp-meta">
+                    <span class="exp-company">JoulesToWatts, Bangalore</span>
+                    <span class="exp-date">June 2025 to September 2025</span>
+                  </div>
+                </div>
+                <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="6 9 12 15 18 9" />
+                </svg>
+              </summary>
+              <div class="accordion-body">
+                <ul class="detail-list" style="--bullet-color: var(--cyan);">
+                  <li>Prepared and reviewed operational reports by analyzing case data, resolution metrics and issue trends to support process improvement.</li>
+                  <li>Monitored and analyzed operational KPIs and case-resolution metrics to identify performance gaps and improvement opportunities.</li>
+                </ul>
+              </div>
+            </details>
+          </div>
+
+          <!-- Role 2 -->
+          <div class="timeline-item" style="--node-color: var(--violet);">
+            <span class="timeline-node" aria-hidden="true"></span>
+            <details class="glass-card tilt-card exp-card">
+              <summary class="accordion-summary">
+                <div class="exp-heading">
+                  <h3>Advisor-1, Technical Support, Data Analysis &amp; Operations</h3>
+                  <div class="exp-meta">
+                    <span class="exp-company">Concentrix, Bangalore</span>
+                    <span class="exp-date">February 2025 to June 2025</span>
+                  </div>
+                </div>
+                <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="6 9 12 15 18 9" />
+                </svg>
+              </summary>
+              <div class="accordion-body">
+                <ul class="detail-list" style="--bullet-color: var(--violet);">
+                  <li>Analyzed technical case data to identify recurring issues, trends and patterns, supporting data-driven recommendations for improved resolution.</li>
+                  <li>Monitored case-resolution KPIs against targets, identified recurring trends and provided insights for process improvement and operational efficiency.</li>
+                </ul>
+              </div>
+            </details>
+          </div>
+
+          <!-- Role 3 -->
+          <div class="timeline-item" style="--node-color: var(--pink);">
+            <span class="timeline-node" aria-hidden="true"></span>
+            <details class="glass-card tilt-card exp-card">
+              <summary class="accordion-summary">
+                <div class="exp-heading">
+                  <h3>Frontend Developer-1 (Intern)</h3>
+                  <div class="exp-meta">
+                    <span class="exp-company">Ethnus Codemithra, Bangalore</span>
+                    <span class="exp-date">May 2023 to July 2023</span>
+                  </div>
+                </div>
+                <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="6 9 12 15 18 9" />
+                </svg>
+              </summary>
+              <div class="accordion-body">
+                <ul class="detail-list" style="--bullet-color: var(--pink);">
+                  <li>Developed a real-time chat application with 10+ generic back-end APIs using MVC architecture and WebSockets for live communication.</li>
+                  <li>Supported one-on-one and group conversations, with notifications for unread messages.</li>
+                </ul>
+              </div>
+            </details>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SKILLS ==================== -->
+    <section id="skills" class="section skills-section reveal">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Technical Toolkit</span>
+          <h2>Analytics <span class="gradient-text">Skills</span></h2>
+          <p class="section-lead">Filter by category tab or expand/collapse each group. Hover or focus chips for short descriptions.</p>
+        </div>
+
+        <!-- Skill Tabs (Radio Buttons + :has()) -->
+        <input type="radio" name="skill-tab" id="skill-all" class="sr-only" checked />
+        <input type="radio" name="skill-tab" id="skill-prog" class="sr-only" />
+        <input type="radio" name="skill-tab" id="skill-bi" class="sr-only" />
+        <input type="radio" name="skill-tab" id="skill-analysis" class="sr-only" />
+        <input type="radio" name="skill-tab" id="skill-db" class="sr-only" />
+        <input type="radio" name="skill-tab" id="skill-tools" class="sr-only" />
+
+        <div class="tab-bar" role="group" aria-label="Filter skill categories">
+          <label for="skill-all" class="tab-label">All <span class="tab-count">5</span></label>
+          <label for="skill-prog" class="tab-label">Programming &amp; Analytics</label>
+          <label for="skill-bi" class="tab-label">Power BI &amp; Visualization</label>
+          <label for="skill-analysis" class="tab-label">Data Analysis</label>
+          <label for="skill-db" class="tab-label">Database &amp; SQL</label>
+          <label for="skill-tools" class="tab-label">Other Tools</label>
+        </div>
+
+        <div class="skills-grid">
+          <!-- Programming and analytics -->
+          <details class="glass-card tilt-card skill-card" data-skill="prog" style="--skill-accent: var(--mint);" open>
+            <summary class="accordion-summary skill-summary">
+              <div class="skill-title-wrap">
+                <span class="skill-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="16 18 22 12 16 6" />
+                    <polyline points="8 6 2 12 8 18" />
+                  </svg>
+                </span>
+                <h3>Programming &amp; Analytics</h3>
+              </div>
+              <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="6 9 12 15 18 9" />
+              </svg>
+            </summary>
+            <div class="accordion-body">
+              <div class="chip-list">
+                <span class="chip" tabindex="0" style="--chip-accent: var(--mint);" data-tooltip="General-purpose language for data analysis and NLP">Python</span>
+                <span class="chip" tabindex="0" style="--chip-accent: var(--cyan);" data-tooltip="Structured Query Language for relational databases">SQL</span>
+                <span class="chip" tabindex="0" style="--chip-accent: var(--cyan);" data-tooltip="Transact-SQL extension for Microsoft SQL Server">T-SQL</span>
+                <span class="chip" tabindex="0" style="--chip-accent: var(--mint);" data-tooltip="DataFrame library for tabular data manipulation">Pandas</span>
+                <span class="chip" tabindex="0" style="--chip-accent: var(--violet);" data-tooltip="Numerical computing with N-dimensional arrays">NumPy</span>
+                <span class="chip" tabindex="0" style="--chip-accent: var(--amber);" data-tooltip="Object-oriented programming language">Java</span>
+              </div>
+            </div>
+          </details>
+
+          <!-- Power BI and visualization -->
+          <details class="glass-card tilt-card skill-card" data-skill="bi" style="--skill-accent: var(--amber);" open>
+            <summary class="accordion-summary skill-summary">
+              <div class="skill-title-wrap">
+                <span class="skill-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="18" y1="20" x2="18" y2="10" />
+                    <line x1="12" y1="20" x2="12" y2="4" />
+                    <line x1="6" y1="20" x2="6" y2="14" />
+                  </svg>
+                </span>
+                <h3>Power BI &amp; Visualization</h3>
+              </div>
+              <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="6 9 12 15 18 9" />
+              </svg>
+            </summary>
+            <div class="accordion-body">
+              <div class="chip-list">
+                <span class="chip" tabindex="0" style="--chip-accent: var(--amber);" data-tooltip="Report authoring and dashboard design tool">Power BI Desktop</span>
+                <span class="chip" tabindex="0" style="--chip-accent: var(--amber);" data-tooltip="Extract, transform and load data preparation">Power Query (ETL)</span>
+                <span class="chip" tabindex="0" style="--chip-accent: var(--pink);" data-tooltip="Data Analysis Expressions for calculated metrics">DAX</span>
+                <span class="chip" tabindex="0" style="--chip-accent: var(--violet);" data-tooltip="Designing relationships and star schemas">Data Modeling</span>
+                <span class="chip" tabindex="0" style="--chip-accent: var(--cyan);" data-tooltip="Cloud publishing and dashboard sharing">Power BI Service</span>
+              </div>
+            </div>
+          </details>
+
+          <!-- Data analysis -->
+          <details class="glass-card tilt-card skill-card" data-skill="analysis" style="--skill-accent: var(--pink);" open>
+            <summary class="accordion-summary skill-summary">
+              <div class="skill-title-wrap">
+                <span class="skill-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M3 3v18h18" />
+                    <path d="m19 9-5 5-4-4-3 3" />
+                  </svg>
+                </span>
+                <h3>Data Analysis</h3>
+              </div>
+              <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="6 9 12 15 18 9" />
+              </svg>
+            </summary>
+            <div class="accordion-body">
+              <div class="chip-list">
+                <span class="chip" tabindex="0" style="--chip-accent: var(--pink);" data-tooltip="Handling missing values, duplicates and formats">Data Cleaning</span>
+                <span class="chip" tabindex="0" style="--chip-accent: var(--cyan);" data-tooltip="Investigating distributions, patterns and anomalies">Exploratory Data Analysis</span>
+                <span class="chip" tabindex="0" style="--chip-accent: var(--mint);" data-tooltip="Identifying shifts over time and segments">Trend Analysis</span>
+                <span class="chip" tabindex="0" style="--chip-accent: var(--violet);" data-tooltip="Quantitative summaries and comparisons">Statistical Analysis</span>
+              </div>
+            </div>
+          </details>
+
+          <!-- Database and SQL -->
+          <details class="glass-card tilt-card skill-card" data-skill="db" style="--skill-accent: var(--cyan);" open>
+            <summary class="accordion-summary skill-summary">
+              <div class="skill-title-wrap">
+                <span class="skill-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <ellipse cx="12" cy="5" rx="9" ry="3" />
+                    <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3" />
+                    <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5" />
+                  </svg>
+                </span>
+                <h3>Database &amp; SQL</h3>
+              </div>
+              <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="6 9 12 15 18 9" />
+              </svg>
+            </summary>
+            <div class="accordion-body">
+              <div class="chip-list">
+                <span class="chip" tabindex="0" style="--chip-accent: var(--cyan);" data-tooltip="Enterprise relational database platform">Microsoft SQL Server</span>
+                <span class="chip" tabindex="0" style="--chip-accent: var(--cyan);" data-tooltip="Combining related tables on keys">Joins</span>
+                <span class="chip" tabindex="0" style="--chip-accent: var(--violet);" data-tooltip="Common Table Expressions for readable queries">CTEs</span>
+                <span class="chip" tabindex="0" style="--chip-accent: var(--pink);" data-tooltip="Row-level rankings and rolling calculations">Window Functions</span>
+                <span class="chip" tabindex="0" style="--chip-accent: var(--mint);" data-tooltip="Nested queries for filtering and calculations">Subqueries</span>
+                <span class="chip" tabindex="0" style="--chip-accent: var(--amber);" data-tooltip="Grouped summaries with SUM, COUNT, AVG">Aggregations</span>
+                <span class="chip" tabindex="0" style="--chip-accent: var(--cyan);" data-tooltip="Database Management Systems fundamentals">DBMS</span>
+              </div>
+            </div>
+          </details>
+
+          <!-- Other tools -->
+          <details class="glass-card tilt-card skill-card" data-skill="tools" style="--skill-accent: var(--violet);" open>
+            <summary class="accordion-summary skill-summary">
+              <div class="skill-title-wrap">
+                <span class="skill-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 2 2 7l10 5 10-5-10-5z" />
+                    <path d="m2 17 10 5 10-5" />
+                    <path d="m2 12 10 5 10-5" />
+                  </svg>
+                </span>
+                <h3>Other Tools</h3>
+              </div>
+              <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="6 9 12 15 18 9" />
+              </svg>
+            </summary>
+            <div class="accordion-body">
+              <div class="chip-list">
+                <span class="chip" tabindex="0" style="--chip-accent: var(--violet);" data-tooltip="Visual analytics and interactive dashboarding">Tableau</span>
+                <span class="chip" tabindex="0" style="--chip-accent: var(--mint);" data-tooltip="Formulas, pivot tables and spreadsheet analysis">Advanced Excel</span>
+                <span class="chip" tabindex="0" style="--chip-accent: var(--cyan);" data-tooltip="Python plotting library for static charts">Matplotlib</span>
+                <span class="chip" tabindex="0" style="--chip-accent: var(--pink);" data-tooltip="Statistical data visualization built on Matplotlib">Seaborn</span>
+              </div>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== PROJECTS ==================== -->
+    <section id="projects" class="section projects-section reveal">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Featured Work &amp; Case Studies</span>
+          <h2>Data &amp; Engineering <span class="gradient-text">Projects</span></h2>
+          <p class="section-lead">13 projects spanning Power BI, SQL, Python, Web, R and C++. Hover or focus a visual card on desktop to flip to its technology stack, or expand details below.</p>
+        </div>
+
+        <!-- Radio Filter Tabs -->
+        <input type="radio" name="project-filter" id="filter-all" class="sr-only" checked />
+        <input type="radio" name="project-filter" id="filter-sql" class="sr-only" />
+        <input type="radio" name="project-filter" id="filter-python" class="sr-only" />
+        <input type="radio" name="project-filter" id="filter-web" class="sr-only" />
+        <input type="radio" name="project-filter" id="filter-powerbi" class="sr-only" />
+        <input type="radio" name="project-filter" id="filter-r" class="sr-only" />
+        <input type="radio" name="project-filter" id="filter-cpp" class="sr-only" />
+
+        <div class="tab-bar" role="group" aria-label="Filter projects by category">
+          <label for="filter-all" class="tab-label">All <span class="tab-count">13</span></label>
+          <label for="filter-sql" class="tab-label">SQL <span class="tab-count">4</span></label>
+          <label for="filter-python" class="tab-label">Python <span class="tab-count">4</span></label>
+          <label for="filter-web" class="tab-label">Web <span class="tab-count">2</span></label>
+          <label for="filter-powerbi" class="tab-label">Power BI <span class="tab-count">1</span></label>
+          <label for="filter-r" class="tab-label">R <span class="tab-count">1</span></label>
+          <label for="filter-cpp" class="tab-label">C++ <span class="tab-count">1</span></label>
+        </div>
+
+        <div class="projects-grid">
+          <!-- 1. Hospital Operations & Resource Optimization Dashboard (Power BI, featured) -->
+          <article class="glass-card tilt-card project-card project-featured" data-category="powerbi">
+            <div class="project-top-meta">
+              <span class="cat-badge">Power BI</span>
+              <span class="featured-badge">Featured</span>
+            </div>
+
+            <div class="project-flip" tabindex="0" aria-label="Hospital Operations Dashboard visual. Focus or hover on desktop to view technology stack.">
+              <div class="project-flip-inner">
+                <div class="flip-face flip-front flip-front--media">
+                  <img class="project-thumb" src="assets/projects/hospital-powerbi.png" alt="Hospital Operations Analytics Power BI Dashboard" loading="lazy" decoding="async" />
+                  <span class="flip-hint">Hover or focus to flip for tech stack</span>
+                </div>
+                <div class="flip-face flip-back">
+                  <span class="flip-back-title">Technology Stack</span>
+                  <div class="tech-chips">
+                    <span class="tech-chip">Power BI Desktop</span>
+                    <span class="tech-chip">Power Query</span>
+                    <span class="tech-chip">DAX</span>
+                    <span class="tech-chip">Data Modeling</span>
+                    <span class="tech-chip">Power BI Service</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-body">
+              <h3 class="project-title">Hospital Operations &amp; Resource Optimization Dashboard</h3>
+              <div class="metric-badges">
+                <span class="metric-badge"><strong>30,000</strong> patients</span>
+                <span class="metric-badge"><strong>45,000</strong> admissions</span>
+                <span class="metric-badge"><strong>415</strong> beds</span>
+                <span class="metric-badge"><strong>98</strong> doctors</span>
+                <span class="metric-badge"><strong>6</strong> sections</span>
+              </div>
+              <div class="tech-chips">
+                <span class="tech-chip">Power BI Desktop</span>
+                <span class="tech-chip">Power Query</span>
+                <span class="tech-chip">DAX</span>
+                <span class="tech-chip">Data Modeling</span>
+                <span class="tech-chip">Power BI Service</span>
+              </div>
+              <details class="mobile-tech-details">
+                <summary>Tech stack <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9" /></svg></summary>
+                <div class="mobile-tech-body">
+                  <div class="tech-chips">
+                    <span class="tech-chip">Power BI Desktop</span>
+                    <span class="tech-chip">Power Query</span>
+                    <span class="tech-chip">DAX</span>
+                    <span class="tech-chip">Data Modeling</span>
+                    <span class="tech-chip">Power BI Service</span>
+                  </div>
+                </div>
+              </details>
+              <details class="project-details">
+                <summary>
+                  View details
+                  <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9" /></svg>
+                </summary>
+                <div class="project-details-body">
+                  <ul class="detail-list">
+                    <li>Interactive healthcare dashboard covering 30,000 patients, 45,000 admissions, 415 beds and 98 doctors.</li>
+                    <li>6 sections including operational overview, patient flow, bed utilization, department performance, ward management and operational KPIs.</li>
+                    <li>Power Query transformations, DAX calculations and data modeling to monitor admissions, discharges, bed occupancy and resource utilization.</li>
+                  </ul>
+                </div>
+              </details>
+              <div class="project-footer">
+                <a href="https://github.com/kshitijshankar/Hospital-Operations-Analytics-" class="btn btn-ghost btn-sm" target="_blank" rel="noopener noreferrer">
+                  View on GitHub
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10" /></svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 2. Hospital HMIS Operations & Resource Optimization Analysis (SQL, featured) -->
+          <article class="glass-card tilt-card project-card project-featured" data-category="sql">
+            <div class="project-top-meta">
+              <span class="cat-badge">SQL</span>
+              <span class="featured-badge">Featured</span>
+            </div>
+
+            <div class="project-flip" tabindex="0" aria-label="Hospital HMIS SQL analysis visual. Focus or hover on desktop to view technology stack.">
+              <div class="project-flip-inner">
+                <div class="flip-face flip-front flip-front--media">
+                  <img class="project-thumb" src="assets/projects/hospital-hmis-sql.png" alt="Hospital HMIS Operations &amp; Resource Optimization Dashboard" loading="lazy" decoding="async" />
+                  <span class="flip-hint">Hover or focus to flip for tech stack</span>
+                </div>
+                <div class="flip-face flip-back">
+                  <span class="flip-back-title">Technology Stack</span>
+                  <div class="tech-chips">
+                    <span class="tech-chip">Microsoft SQL Server</span>
+                    <span class="tech-chip">SSMS</span>
+                    <span class="tech-chip">T-SQL</span>
+                    <span class="tech-chip">CTEs</span>
+                    <span class="tech-chip">JOINs</span>
+                    <span class="tech-chip">Window Functions</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-body">
+              <h3 class="project-title">Hospital HMIS Operations &amp; Resource Optimization Analysis</h3>
+              <div class="metric-badges">
+                <span class="metric-badge"><strong>19</strong> tables</span>
+                <span class="metric-badge"><strong>30,000</strong> patients</span>
+                <span class="metric-badge"><strong>45,000</strong> admissions</span>
+                <span class="metric-badge"><strong>98</strong> doctors</span>
+                <span class="metric-badge"><strong>415</strong> beds</span>
+                <span class="metric-badge"><strong>500</strong> employees</span>
+              </div>
+              <div class="tech-chips">
+                <span class="tech-chip">Microsoft SQL Server</span>
+                <span class="tech-chip">SSMS</span>
+                <span class="tech-chip">T-SQL</span>
+                <span class="tech-chip">CTEs</span>
+                <span class="tech-chip">JOINs</span>
+                <span class="tech-chip">Window Functions</span>
+              </div>
+              <details class="mobile-tech-details">
+                <summary>Tech stack <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9" /></svg></summary>
+                <div class="mobile-tech-body">
+                  <div class="tech-chips">
+                    <span class="tech-chip">Microsoft SQL Server</span>
+                    <span class="tech-chip">SSMS</span>
+                    <span class="tech-chip">T-SQL</span>
+                    <span class="tech-chip">CTEs</span>
+                    <span class="tech-chip">JOINs</span>
+                    <span class="tech-chip">Window Functions</span>
+                  </div>
+                </div>
+              </details>
+              <details class="project-details">
+                <summary>
+                  View details
+                  <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9" /></svg>
+                </summary>
+                <div class="project-details-body">
+                  <ul class="detail-list">
+                    <li>Relational database with 30,000 patients, 45,000 admissions, 98 doctors, 415 beds and 500 employees across 19 tables.</li>
+                    <li>KPIs for admissions, bed utilization, billing, diagnostics, prescriptions and inventory.</li>
+                    <li>Univariate, bivariate and multivariate analysis using JOINs, GROUP BY, CASE WHEN, CTEs and window functions.</li>
+                  </ul>
+                </div>
+              </details>
+              <div class="project-footer">
+                <a href="https://github.com/kshitijshankar/-Hospital-Operations-Resource-Optimization-Analysis-using-SQL" class="btn btn-ghost btn-sm" target="_blank" rel="noopener noreferrer">
+                  View on GitHub
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10" /></svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 3. Telecom Customer Churn & Retention Analysis (SQL, featured + CSS donut chart) -->
+          <article class="glass-card tilt-card project-card project-featured" data-category="sql">
+            <div class="project-top-meta">
+              <span class="cat-badge">SQL</span>
+              <span class="featured-badge">Featured</span>
+            </div>
+
+            <div class="project-flip" tabindex="0" aria-label="Telecom Churn CSS donut chart showing 20.37 percent churned and 79.63 percent retained. Focus or hover on desktop to view technology stack.">
+              <div class="project-flip-inner">
+                <div class="flip-face flip-front flip-front--media">
+                  <img class="project-thumb" src="assets/projects/telecom-churn.png" alt="Telecom Customer Churn &amp; Retention Analysis Dashboard" loading="lazy" decoding="async" />
+                  <span class="flip-hint">Hover or focus to flip for tech stack</span>
+                </div>
+                <div class="flip-face flip-back">
+                  <span class="flip-back-title">Technology Stack</span>
+                  <div class="tech-chips">
+                    <span class="tech-chip">Microsoft SQL Server</span>
+                    <span class="tech-chip">T-SQL</span>
+                    <span class="tech-chip">CTEs</span>
+                    <span class="tech-chip">CASE WHEN</span>
+                    <span class="tech-chip">Subqueries</span>
+                    <span class="tech-chip">Aggregations</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-body">
+              <h3 class="project-title">Telecom Customer Churn &amp; Retention Analysis</h3>
+              <div class="metric-badges">
+                <span class="metric-badge"><strong>10,000</strong> customers</span>
+                <span class="metric-badge"><strong>4</strong> partners</span>
+                <span class="metric-badge"><strong>2,037</strong> churned</span>
+                <span class="metric-badge"><strong>20.37%</strong> churn rate</span>
+              </div>
+              <div class="donut-inline-panel">
+                <div class="donut-wrap donut-wrap--compact">
+                  <div class="css-donut css-donut--sm" role="img" aria-label="Donut chart: 20.37% churned and 79.63% retained">
+                    <div class="donut-center">
+                      <strong>20.37%</strong>
+                      <span>Churned</span>
+                    </div>
+                  </div>
+                  <div class="donut-legend">
+                    <span class="legend-item"><span class="legend-swatch" style="background: var(--pink);"></span>20.37% Churned</span>
+                    <span class="legend-item"><span class="legend-swatch" style="background: var(--cyan);"></span>79.63% Retained</span>
+                  </div>
+                </div>
+              </div>
+              <div class="tech-chips">
+                <span class="tech-chip">Microsoft SQL Server</span>
+                <span class="tech-chip">T-SQL</span>
+                <span class="tech-chip">CTEs</span>
+                <span class="tech-chip">CASE WHEN</span>
+                <span class="tech-chip">Subqueries</span>
+                <span class="tech-chip">Aggregations</span>
+              </div>
+              <details class="mobile-tech-details">
+                <summary>Tech stack <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9" /></svg></summary>
+                <div class="mobile-tech-body">
+                  <div class="tech-chips">
+                    <span class="tech-chip">Microsoft SQL Server</span>
+                    <span class="tech-chip">T-SQL</span>
+                    <span class="tech-chip">CTEs</span>
+                    <span class="tech-chip">CASE WHEN</span>
+                    <span class="tech-chip">Subqueries</span>
+                    <span class="tech-chip">Aggregations</span>
+                  </div>
+                </div>
+              </details>
+              <details class="project-details">
+                <summary>
+                  View details
+                  <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9" /></svg>
+                </summary>
+                <div class="project-details-body">
+                  <ul class="detail-list">
+                    <li>10,000 customer records across 4 telecom partners; 2,037 churned customers, a 20.37% churn rate.</li>
+                    <li>Segmentation across demographic, geographic, partner and service-usage dimensions to find high-churn groups.</li>
+                  </ul>
+                </div>
+              </details>
+              <div class="project-footer">
+                <a href="https://github.com/kshitijshankar/Telecom-customer-churn-analysis-SQL" class="btn btn-ghost btn-sm" target="_blank" rel="noopener noreferrer">
+                  View on GitHub
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10" /></svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 4. Chocolate Sales Performance & Revenue Analysis (SQL) -->
+          <article class="glass-card tilt-card project-card" data-category="sql">
+            <div class="project-top-meta">
+              <span class="cat-badge">SQL</span>
+            </div>
+            <div class="project-flip" tabindex="0" aria-label="Chocolate Sales SQL analysis visual. Focus or hover on desktop to view technology stack.">
+              <div class="project-flip-inner">
+                <div class="flip-face flip-front flip-front--media">
+                  <img class="project-thumb" src="assets/projects/chocolate-sales.png" alt="Chocolate Sales Performance &amp; Revenue Analysis Dashboard" loading="lazy" decoding="async" />
+                  <span class="flip-hint">Hover or focus to flip for tech stack</span>
+                </div>
+                <div class="flip-face flip-back">
+                  <span class="flip-back-title">Technology Stack</span>
+                  <div class="tech-chips">
+                    <span class="tech-chip">Microsoft SQL Server</span>
+                    <span class="tech-chip">T-SQL</span>
+                    <span class="tech-chip">CTEs</span>
+                    <span class="tech-chip">Window Functions</span>
+                    <span class="tech-chip">CASE WHEN</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">Chocolate Sales Performance &amp; Revenue Analysis</h3>
+              <div class="metric-badges">
+                <span class="metric-badge"><strong>1,094</strong> transactions</span>
+                <span class="metric-badge"><strong>25</strong> salespeople</span>
+                <span class="metric-badge"><strong>6</strong> countries</span>
+                <span class="metric-badge"><strong>22</strong> products</span>
+              </div>
+              <div class="tech-chips">
+                <span class="tech-chip">Microsoft SQL Server</span>
+                <span class="tech-chip">T-SQL</span>
+                <span class="tech-chip">CTEs</span>
+                <span class="tech-chip">Window Functions</span>
+              </div>
+              <details class="mobile-tech-details">
+                <summary>Tech stack <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9" /></svg></summary>
+                <div class="mobile-tech-body">
+                  <div class="tech-chips">
+                    <span class="tech-chip">Microsoft SQL Server</span>
+                    <span class="tech-chip">T-SQL</span>
+                    <span class="tech-chip">CTEs</span>
+                    <span class="tech-chip">Window Functions</span>
+                    <span class="tech-chip">CASE WHEN</span>
+                  </div>
+                </div>
+              </details>
+              <details class="project-details">
+                <summary>View details <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9" /></svg></summary>
+                <div class="project-details-body">
+                  <ul class="detail-list">
+                    <li>1,094 transactions across 25 salespeople, 6 countries and 22 products.</li>
+                    <li>KPIs for revenue, boxes shipped, transaction value and product performance.</li>
+                    <li>Monthly and quarterly trends, with rankings of salespeople, countries and products.</li>
+                  </ul>
+                </div>
+              </details>
+              <div class="project-footer">
+                <a href="https://github.com/kshitijshankar/Chocolate-Sales-Performance-Revenue-Analysis-SQL" class="btn btn-ghost btn-sm" target="_blank" rel="noopener noreferrer">View on GitHub <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10" /></svg></a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 5. ODI Cricket Player Performance Analysis (SQL) -->
+          <article class="glass-card tilt-card project-card" data-category="sql">
+            <div class="project-top-meta">
+              <span class="cat-badge">SQL</span>
+            </div>
+            <div class="project-flip" tabindex="0" aria-label="ODI Cricket SQL analysis visual. Focus or hover on desktop to view technology stack.">
+              <div class="project-flip-inner">
+                <div class="flip-face flip-front flip-front--media">
+                  <img class="project-thumb" src="assets/projects/odi-cricket.png" alt="ODI Cricket Player Performance Analysis Dashboard" loading="lazy" decoding="async" />
+                  <span class="flip-hint">Hover or focus to flip for tech stack</span>
+                </div>
+                <div class="flip-face flip-back">
+                  <span class="flip-back-title">Technology Stack</span>
+                  <div class="tech-chips">
+                    <span class="tech-chip">Microsoft SQL Server</span>
+                    <span class="tech-chip">SSMS</span>
+                    <span class="tech-chip">T-SQL</span>
+                    <span class="tech-chip">CTEs</span>
+                    <span class="tech-chip">Window Functions</span>
+                    <span class="tech-chip">Aggregations</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">ODI Cricket Player Performance Analysis</h3>
+              <div class="metric-badges">
+                <span class="metric-badge"><strong>1,540</strong> player records</span>
+              </div>
+              <div class="tech-chips">
+                <span class="tech-chip">Microsoft SQL Server</span>
+                <span class="tech-chip">T-SQL</span>
+                <span class="tech-chip">CTEs</span>
+                <span class="tech-chip">Window Functions</span>
+              </div>
+              <details class="mobile-tech-details">
+                <summary>Tech stack <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9" /></svg></summary>
+                <div class="mobile-tech-body">
+                  <div class="tech-chips">
+                    <span class="tech-chip">Microsoft SQL Server</span>
+                    <span class="tech-chip">SSMS</span>
+                    <span class="tech-chip">T-SQL</span>
+                    <span class="tech-chip">CTEs</span>
+                    <span class="tech-chip">Window Functions</span>
+                    <span class="tech-chip">Aggregations</span>
+                  </div>
+                </div>
+              </details>
+              <details class="project-details">
+                <summary>View details <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9" /></svg></summary>
+                <div class="project-details-body">
+                  <ul class="detail-list">
+                    <li>1,540 player records covering batting, bowling, experience and match-winning performance.</li>
+                    <li>KPIs for runs, wickets, batting averages and strike rates.</li>
+                    <li>Segmented and ranked players using CTEs, CASE WHEN, subqueries and window functions.</li>
+                  </ul>
+                </div>
+              </details>
+              <div class="project-footer">
+                <a href="https://github.com/kshitijshankar/ODI-Cricket-Player-Performance-Analysis-SQL" class="btn btn-ghost btn-sm" target="_blank" rel="noopener noreferrer">View on GitHub <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10" /></svg></a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 6. IMDb Movie Review Sentiment Analysis (Python + 4 animated CSS ring charts) -->
+          <article class="glass-card tilt-card project-card" data-category="python">
+            <div class="project-top-meta">
+              <span class="cat-badge">Python</span>
+            </div>
+            <div class="project-flip" tabindex="0" aria-label="IMDb sentiment ring charts showing 89.2% accuracy, 88.2% precision, 90.6% recall and 89.4% F1. Focus or hover on desktop to view technology stack.">
+              <div class="project-flip-inner">
+                <div class="flip-face flip-front flip-front--media">
+                  <img class="project-thumb" src="assets/projects/imdb-sentiment.png" alt="IMDb Movie Review Sentiment Analysis Dashboard" loading="lazy" decoding="async" />
+                  <span class="flip-hint">Hover or focus to flip for tech stack</span>
+                </div>
+                <div class="flip-face flip-back">
+                  <span class="flip-back-title">Technology Stack</span>
+                  <div class="tech-chips">
+                    <span class="tech-chip">Python</span>
+                    <span class="tech-chip">Pandas</span>
+                    <span class="tech-chip">NumPy</span>
+                    <span class="tech-chip">NLTK</span>
+                    <span class="tech-chip">Scikit-learn</span>
+                    <span class="tech-chip">TF-IDF</span>
+                    <span class="tech-chip">Logistic Regression</span>
+                    <span class="tech-chip">Matplotlib</span>
+                    <span class="tech-chip">Seaborn</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">IMDb Movie Review Sentiment Analysis</h3>
+              <div class="metric-badges">
+                <span class="metric-badge"><strong>50,000</strong> reviews</span>
+                <span class="metric-badge"><strong>418</strong> duplicates removed</span>
+                <span class="metric-badge"><strong>10,000</strong> TF-IDF features</span>
+              </div>
+              <div class="rings-inline-panel">
+                <div class="rings-grid rings-grid--row" role="img" aria-label="Sentiment model scores: Accuracy 89.2%, Precision 88.2%, Recall 90.6%, F1 89.4%">
+                  <div class="ring-item">
+                    <div class="css-ring css-ring--sm" style="--pct: 89.2%; --ring-color: var(--mint);"><span>89.2%</span></div>
+                    <span class="ring-label">Accuracy</span>
+                  </div>
+                  <div class="ring-item">
+                    <div class="css-ring css-ring--sm" style="--pct: 88.2%; --ring-color: var(--cyan);"><span>88.2%</span></div>
+                    <span class="ring-label">Precision</span>
+                  </div>
+                  <div class="ring-item">
+                    <div class="css-ring css-ring--sm" style="--pct: 90.6%; --ring-color: var(--amber);"><span>90.6%</span></div>
+                    <span class="ring-label">Recall</span>
+                  </div>
+                  <div class="ring-item">
+                    <div class="css-ring css-ring--sm" style="--pct: 89.4%; --ring-color: var(--pink);"><span>89.4%</span></div>
+                    <span class="ring-label">F1 Score</span>
+                  </div>
+                </div>
+              </div>
+              <div class="tech-chips">
+                <span class="tech-chip">Python</span>
+                <span class="tech-chip">NLTK</span>
+                <span class="tech-chip">Scikit-learn</span>
+                <span class="tech-chip">TF-IDF</span>
+              </div>
+              <details class="mobile-tech-details">
+                <summary>Tech stack <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9" /></svg></summary>
+                <div class="mobile-tech-body">
+                  <div class="tech-chips">
+                    <span class="tech-chip">Python</span>
+                    <span class="tech-chip">Pandas</span>
+                    <span class="tech-chip">NumPy</span>
+                    <span class="tech-chip">NLTK</span>
+                    <span class="tech-chip">Scikit-learn</span>
+                    <span class="tech-chip">TF-IDF</span>
+                    <span class="tech-chip">Logistic Regression</span>
+                    <span class="tech-chip">Matplotlib</span>
+                    <span class="tech-chip">Seaborn</span>
+                  </div>
+                </div>
+              </details>
+              <details class="project-details">
+                <summary>View details <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9" /></svg></summary>
+                <div class="project-details-body">
+                  <ul class="detail-list">
+                    <li>50,000 reviews (25,000 positive, 25,000 negative); removed 418 duplicate records.</li>
+                    <li>Explored word frequency, review length and sentiment distribution.</li>
+                    <li>TF-IDF (10,000 features) with Logistic Regression: 89.2% accuracy, 88.2% precision, 90.6% recall, 89.4% F1.</li>
+                  </ul>
+                </div>
+              </details>
+              <div class="project-footer">
+                <a href="https://github.com/kshitijshankar/IMDb-Movie-Review-Sentiment-Analysis" class="btn btn-ghost btn-sm" target="_blank" rel="noopener noreferrer">View on GitHub <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10" /></svg></a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 7. Library Management System (Python) -->
+          <article class="glass-card tilt-card project-card" data-category="python">
+            <div class="project-top-meta">
+              <span class="cat-badge">Python</span>
+            </div>
+            <div class="project-flip" tabindex="0" aria-label="Library Management System visual. Focus or hover on desktop to view technology stack.">
+              <div class="project-flip-inner">
+                <div class="flip-face flip-front flip-front--media">
+                  <img class="project-thumb" src="assets/projects/library-erp.png" alt="Library Management System ERP Dashboard" loading="lazy" decoding="async" />
+                  <span class="flip-hint">Hover or focus to flip for tech stack</span>
+                </div>
+                <div class="flip-face flip-back">
+                  <span class="flip-back-title">Technology Stack</span>
+                  <div class="tech-chips">
+                    <span class="tech-chip">Python</span>
+                    <span class="tech-chip">Functions</span>
+                    <span class="tech-chip">Lists</span>
+                    <span class="tech-chip">Conditionals</span>
+                    <span class="tech-chip">Loops</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">Library Management System</h3>
+              <div class="metric-badges">
+                <span class="metric-badge"><strong>7</strong> modules</span>
+                <span class="metric-badge">ERP-based workflow</span>
+              </div>
+              <div class="tech-chips">
+                <span class="tech-chip">Python</span>
+                <span class="tech-chip">Functions</span>
+                <span class="tech-chip">Lists</span>
+                <span class="tech-chip">Loops</span>
+              </div>
+              <details class="mobile-tech-details">
+                <summary>Tech stack <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9" /></svg></summary>
+                <div class="mobile-tech-body">
+                  <div class="tech-chips">
+                    <span class="tech-chip">Python</span>
+                    <span class="tech-chip">Functions</span>
+                    <span class="tech-chip">Lists</span>
+                    <span class="tech-chip">Conditionals</span>
+                    <span class="tech-chip">Loops</span>
+                  </div>
+                </div>
+              </details>
+              <details class="project-details">
+                <summary>View details <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9" /></svg></summary>
+                <div class="project-details-body">
+                  <ul class="detail-list">
+                    <li>ERP-based library application to manage books, users, inventory, and the issue–return process efficiently.</li>
+                    <li>7 core modules: Stock Book, Inventory Check, Issue Book, Return Book, Register User, List User and Issued Book Check.</li>
+                  </ul>
+                </div>
+              </details>
+              <div class="project-footer">
+                <a href="https://github.com/kshitijshankar/Library-Managemet-System" class="btn btn-ghost btn-sm" target="_blank" rel="noopener noreferrer">View on GitHub <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10" /></svg></a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 8. Screen & Volume Control Using Hand Recognition (Python) -->
+          <article class="glass-card tilt-card project-card" data-category="python">
+            <div class="project-top-meta">
+              <span class="cat-badge">Python</span>
+            </div>
+            <div class="project-flip" tabindex="0" aria-label="Hand Recognition computer vision visual. Focus or hover on desktop to view technology stack.">
+              <div class="project-flip-inner">
+                <div class="flip-face flip-front flip-front--media">
+                  <img class="project-thumb" src="assets/projects/hand-recognition.png" alt="Screen &amp; Volume Control Using Hand Recognition with OpenCV" loading="lazy" decoding="async" />
+                  <span class="flip-hint">Hover or focus to flip for tech stack</span>
+                </div>
+                <div class="flip-face flip-back">
+                  <span class="flip-back-title">Technology Stack</span>
+                  <div class="tech-chips">
+                    <span class="tech-chip">Python</span>
+                    <span class="tech-chip">OpenCV</span>
+                    <span class="tech-chip">CVZone</span>
+                    <span class="tech-chip">MediaPipe</span>
+                    <span class="tech-chip">NumPy</span>
+                    <span class="tech-chip">PyAutoGUI</span>
+                    <span class="tech-chip">PyCAW</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">Screen &amp; Volume Control Using Hand Recognition</h3>
+              <div class="metric-badges">
+                <span class="metric-badge"><strong>5</strong> finger-state indicators</span>
+              </div>
+              <div class="tech-chips">
+                <span class="tech-chip">Python</span>
+                <span class="tech-chip">OpenCV</span>
+                <span class="tech-chip">MediaPipe</span>
+                <span class="tech-chip">PyCAW</span>
+              </div>
+              <details class="mobile-tech-details">
+                <summary>Tech stack <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9" /></svg></summary>
+                <div class="mobile-tech-body">
+                  <div class="tech-chips">
+                    <span class="tech-chip">Python</span>
+                    <span class="tech-chip">OpenCV</span>
+                    <span class="tech-chip">CVZone</span>
+                    <span class="tech-chip">MediaPipe</span>
+                    <span class="tech-chip">NumPy</span>
+                    <span class="tech-chip">PyAutoGUI</span>
+                    <span class="tech-chip">PyCAW</span>
+                  </div>
+                </div>
+              </details>
+              <details class="project-details">
+                <summary>View details <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9" /></svg></summary>
+                <div class="project-details-body">
+                  <ul class="detail-list">
+                    <li>Real-time, touch-free desktop control using webcam hand tracking.</li>
+                    <li>Gestures mapped using 5 finger-state indicators; controls system volume and desktop actions.</li>
+                  </ul>
+                </div>
+              </details>
+              <div class="project-footer">
+                <a href="https://github.com/kshitijshankar/Screen-And-Volume-Control-Using-Hand-Recognition-with-OpenCV" class="btn btn-ghost btn-sm" target="_blank" rel="noopener noreferrer">View on GitHub <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10" /></svg></a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 9. Employee Management System (Python) -->
+          <article class="glass-card tilt-card project-card" data-category="python">
+            <div class="project-top-meta">
+              <span class="cat-badge">Python</span>
+            </div>
+            <div class="project-flip" tabindex="0" aria-label="Employee Management System visual. Focus or hover on desktop to view technology stack.">
+              <div class="project-flip-inner">
+                <div class="flip-face flip-front flip-front--media">
+                  <img class="project-thumb" src="assets/projects/employee-management.png" alt="Employee Management System Dashboard" loading="lazy" decoding="async" />
+                  <span class="flip-hint">Hover or focus to flip for tech stack</span>
+                </div>
+                <div class="flip-face flip-back">
+                  <span class="flip-back-title">Technology Stack</span>
+                  <div class="tech-chips">
+                    <span class="tech-chip">Python</span>
+                    <span class="tech-chip">Functions</span>
+                    <span class="tech-chip">Lists</span>
+                    <span class="tech-chip">Conditionals</span>
+                    <span class="tech-chip">Loops</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">Employee Management System</h3>
+              <div class="metric-badges">
+                <span class="metric-badge"><strong>6</strong> operations</span>
+                <span class="metric-badge"><strong>&#8377;2,45,000</strong>/mo</span>
+                <span class="metric-badge"><strong>&#8377;29,40,000</strong>/yr</span>
+              </div>
+              <div class="tech-chips">
+                <span class="tech-chip">Python</span>
+                <span class="tech-chip">Functions</span>
+                <span class="tech-chip">Lists</span>
+                <span class="tech-chip">Loops</span>
+              </div>
+              <details class="mobile-tech-details">
+                <summary>Tech stack <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9" /></svg></summary>
+                <div class="mobile-tech-body">
+                  <div class="tech-chips">
+                    <span class="tech-chip">Python</span>
+                    <span class="tech-chip">Functions</span>
+                    <span class="tech-chip">Lists</span>
+                    <span class="tech-chip">Conditionals</span>
+                    <span class="tech-chip">Loops</span>
+                  </div>
+                </div>
+              </details>
+              <details class="project-details">
+                <summary>View details <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9" /></svg></summary>
+                <div class="project-details-body">
+                  <ul class="detail-list">
+                    <li>6 operations: registration, record viewing, search, salary updates, removal and payroll summary.</li>
+                    <li>Payroll reporting on sample records: &#8377;2,45,000 monthly and &#8377;29,40,000 annual.</li>
+                  </ul>
+                </div>
+              </details>
+              <div class="project-footer">
+                <a href="https://github.com/kshitijshankar/Employee-Management-System" class="btn btn-ghost btn-sm" target="_blank" rel="noopener noreferrer">View on GitHub <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10" /></svg></a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 10. Indian Crime Intelligence & Public Safety Analytics (ICIPS) (Web) -->
+          <article class="glass-card tilt-card project-card" data-category="web">
+            <div class="project-top-meta">
+              <span class="cat-badge">Web</span>
+            </div>
+            <div class="project-flip" tabindex="0" aria-label="ICIPS Web analytics visual. Focus or hover on desktop to view technology stack.">
+              <div class="project-flip-inner">
+                <div class="flip-face flip-front flip-front--media">
+                  <img class="project-thumb" src="assets/projects/icips-crime.png" alt="Indian Crime Intelligence &amp; Public Safety Analytics (ICIPS) Dashboard" loading="lazy" decoding="async" />
+                  <span class="flip-hint">Hover or focus to flip for tech stack</span>
+                </div>
+                <div class="flip-face flip-back">
+                  <span class="flip-back-title">Technology Stack</span>
+                  <div class="tech-chips">
+                    <span class="tech-chip">JavaScript</span>
+                    <span class="tech-chip">HTML</span>
+                    <span class="tech-chip">CSS</span>
+                    <span class="tech-chip">JSON</span>
+                    <span class="tech-chip">CSV</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">Indian Crime Intelligence &amp; Public Safety Analytics (ICIPS)</h3>
+              <div class="metric-badges">
+                <span class="metric-badge">City &amp; domain views</span>
+                <span class="metric-badge">Case resolution</span>
+              </div>
+              <div class="tech-chips">
+                <span class="tech-chip">JavaScript</span>
+                <span class="tech-chip">HTML</span>
+                <span class="tech-chip">CSS</span>
+                <span class="tech-chip">JSON</span>
+                <span class="tech-chip">CSV</span>
+              </div>
+              <details class="mobile-tech-details">
+                <summary>Tech stack <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9" /></svg></summary>
+                <div class="mobile-tech-body">
+                  <div class="tech-chips">
+                    <span class="tech-chip">JavaScript</span>
+                    <span class="tech-chip">HTML</span>
+                    <span class="tech-chip">CSS</span>
+                    <span class="tech-chip">JSON</span>
+                    <span class="tech-chip">CSV</span>
+                  </div>
+                </div>
+              </details>
+              <details class="project-details">
+                <summary>View details <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9" /></svg></summary>
+                <div class="project-details-body">
+                  <ul class="detail-list">
+                    <li>Organizes crime records by city, category, date, victim demographics, crime domain and case status.</li>
+                    <li>Views for crime distribution, geographic comparison, demographics and case resolution.</li>
+                  </ul>
+                </div>
+              </details>
+              <div class="project-footer">
+                <a href="https://kshitijshankar.github.io/ICIPS-Crime-Intelligence/" class="btn btn-ghost btn-sm" target="_blank" rel="noopener noreferrer">Live Website <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10" /></svg></a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 11. Live Traffic & Accident Intelligence, Web Analytics (Web) -->
+          <article class="glass-card tilt-card project-card" data-category="web">
+            <div class="project-top-meta">
+              <span class="cat-badge">Web</span>
+            </div>
+            <div class="project-flip" tabindex="0" aria-label="Traffic Web Analytics dashboard visual. Focus or hover on desktop to view technology stack.">
+              <div class="project-flip-inner">
+                <div class="flip-face flip-front flip-front--media">
+                  <img class="project-thumb" src="assets/projects/traffic-web.png" alt="Live Traffic &amp; Accident Intelligence Web Analytics Dashboard" loading="lazy" decoding="async" />
+                  <span class="flip-hint">Hover or focus to flip for tech stack</span>
+                </div>
+                <div class="flip-face flip-back">
+                  <span class="flip-back-title">Technology Stack</span>
+                  <div class="tech-chips">
+                    <span class="tech-chip">JavaScript</span>
+                    <span class="tech-chip">HTML</span>
+                    <span class="tech-chip">CSS</span>
+                    <span class="tech-chip">JSON</span>
+                    <span class="tech-chip">CSV</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">Live Traffic &amp; Accident Intelligence, Web Analytics</h3>
+              <div class="metric-badges">
+                <span class="metric-badge">Time trends</span>
+                <span class="metric-badge">Geographic views</span>
+              </div>
+              <div class="tech-chips">
+                <span class="tech-chip">JavaScript</span>
+                <span class="tech-chip">HTML</span>
+                <span class="tech-chip">CSS</span>
+                <span class="tech-chip">JSON</span>
+                <span class="tech-chip">CSV</span>
+              </div>
+              <details class="mobile-tech-details">
+                <summary>Tech stack <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9" /></svg></summary>
+                <div class="mobile-tech-body">
+                  <div class="tech-chips">
+                    <span class="tech-chip">JavaScript</span>
+                    <span class="tech-chip">HTML</span>
+                    <span class="tech-chip">CSS</span>
+                    <span class="tech-chip">JSON</span>
+                    <span class="tech-chip">CSV</span>
+                  </div>
+                </div>
+              </details>
+              <details class="project-details">
+                <summary>View details <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9" /></svg></summary>
+                <div class="project-details-body">
+                  <ul class="detail-list">
+                    <li>Web interface for traffic and emergency incident data.</li>
+                    <li>Dashboard components for time trends, geographic distribution, categories and recurring patterns.</li>
+                  </ul>
+                </div>
+              </details>
+              <div class="project-footer">
+                <a href="https://kshitijshankar.github.io/-Live-Traffic-Accident-Intelligence/" class="btn btn-ghost btn-sm" target="_blank" rel="noopener noreferrer">Live Website <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10" /></svg></a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 12. Refugee Resettlement Network Analysis (R) -->
+          <article class="glass-card tilt-card project-card" data-category="r">
+            <div class="project-top-meta">
+              <span class="cat-badge">R</span>
+            </div>
+            <div class="project-flip" tabindex="0" aria-label="Refugee Resettlement network graph visual. Focus or hover on desktop to view technology stack.">
+              <div class="project-flip-inner">
+                <div class="flip-face flip-front flip-front--media">
+                  <img class="project-thumb" src="assets/projects/refugee-network.png" alt="Refugee Resettlement Network Analysis Visualization" loading="lazy" decoding="async" />
+                  <span class="flip-hint">Hover or focus to flip for tech stack</span>
+                </div>
+                <div class="flip-face flip-back">
+                  <span class="flip-back-title">Technology Stack</span>
+                  <div class="tech-chips">
+                    <span class="tech-chip">R</span>
+                    <span class="tech-chip">igraph</span>
+                    <span class="tech-chip">Graph Theory</span>
+                    <span class="tech-chip">Community Detection</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">Refugee Resettlement Network Analysis</h3>
+              <div class="metric-badges">
+                <span class="metric-badge"><strong>5</strong> algorithms</span>
+                <span class="metric-badge">Directed &amp; undirected</span>
+              </div>
+              <div class="tech-chips">
+                <span class="tech-chip">R</span>
+                <span class="tech-chip">igraph</span>
+                <span class="tech-chip">Graph Theory</span>
+                <span class="tech-chip">Community Detection</span>
+              </div>
+              <details class="mobile-tech-details">
+                <summary>Tech stack <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9" /></svg></summary>
+                <div class="mobile-tech-body">
+                  <div class="tech-chips">
+                    <span class="tech-chip">R</span>
+                    <span class="tech-chip">igraph</span>
+                    <span class="tech-chip">Graph Theory</span>
+                    <span class="tech-chip">Community Detection</span>
+                  </div>
+                </div>
+              </details>
+              <details class="project-details">
+                <summary>View details <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9" /></svg></summary>
+                <div class="project-details-body">
+                  <ul class="detail-list">
+                    <li>5 algorithms: Fast Greedy, Walktrap, Spinglass, Label Propagation and Girvan-Newman.</li>
+                    <li>Directed and undirected analysis, network simplification, connected components and community visualization.</li>
+                  </ul>
+                </div>
+              </details>
+              <div class="project-footer">
+                <a href="https://github.com/kshitijshankar/REFUGEE-MIGRATION-ANALYSIS" class="btn btn-ghost btn-sm" target="_blank" rel="noopener noreferrer">View on GitHub <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10" /></svg></a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 13. Wi-Fi & Voice Controlled Smart Car (C++) -->
+          <article class="glass-card tilt-card project-card" data-category="cpp">
+            <div class="project-top-meta">
+              <span class="cat-badge">C++</span>
+            </div>
+            <div class="project-flip" tabindex="0" aria-label="Wi-Fi and Voice Controlled Smart Car visual. Focus or hover on desktop to view technology stack.">
+              <div class="project-flip-inner">
+                <div class="flip-face flip-front flip-front--media">
+                  <img class="project-thumb" src="assets/projects/smart-car.png" alt="Wi-Fi &amp; Voice Controlled Smart Car using ESP8266" loading="lazy" decoding="async" />
+                  <span class="flip-hint">Hover or focus to flip for tech stack</span>
+                </div>
+                <div class="flip-face flip-back">
+                  <span class="flip-back-title">Technology Stack</span>
+                  <div class="tech-chips">
+                    <span class="tech-chip">C++</span>
+                    <span class="tech-chip">Arduino IDE</span>
+                    <span class="tech-chip">ESP8266</span>
+                    <span class="tech-chip">Blynk IoT</span>
+                    <span class="tech-chip">PWM</span>
+                    <span class="tech-chip">Ultrasonic Sensor</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">Wi-Fi &amp; Voice Controlled Smart Car</h3>
+              <div class="metric-badges">
+                <span class="metric-badge"><strong>9</strong> Blynk pins</span>
+                <span class="metric-badge"><strong>7 cm</strong> obstacle stop</span>
+              </div>
+              <div class="tech-chips">
+                <span class="tech-chip">C++</span>
+                <span class="tech-chip">ESP8266</span>
+                <span class="tech-chip">Blynk IoT</span>
+                <span class="tech-chip">PWM</span>
+              </div>
+              <details class="mobile-tech-details">
+                <summary>Tech stack <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9" /></svg></summary>
+                <div class="mobile-tech-body">
+                  <div class="tech-chips">
+                    <span class="tech-chip">C++</span>
+                    <span class="tech-chip">Arduino IDE</span>
+                    <span class="tech-chip">ESP8266</span>
+                    <span class="tech-chip">Blynk IoT</span>
+                    <span class="tech-chip">PWM</span>
+                    <span class="tech-chip">Ultrasonic Sensor</span>
+                  </div>
+                </div>
+              </details>
+              <details class="project-details">
+                <summary>View details <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9" /></svg></summary>
+                <div class="project-details-body">
+                  <ul class="detail-list">
+                    <li>Wireless and voice control with forward, backward, left and right movement.</li>
+                    <li>PWM speed control, 9 Blynk virtual pins and automatic obstacle stop at 7 cm.</li>
+                  </ul>
+                </div>
+              </details>
+              <div class="project-footer">
+                <a href="https://github.com/kshitijshankar/WIFI-and-VOICE-controlled-car-using-ESP-8266" class="btn btn-ghost btn-sm" target="_blank" rel="noopener noreferrer">View on GitHub <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10" /></svg></a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CERTIFICATIONS ==================== -->
+    <section id="certifications" class="section reveal">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Verified Credentials</span>
+          <h2>Certifications &amp; <span class="gradient-text">Workshops</span></h2>
+          <p class="section-lead">Each certificate opens in a new tab.</p>
+        </div>
+
+        <div class="certs-grid">
+          <a href="https://drive.google.com/file/d/1L-uI9ShczKen_xFU4LNAHVqMjCRzc3bz/view?pli=1" class="glass-card tilt-card cert-card" style="--cert-accent: var(--amber);" target="_blank" rel="noopener noreferrer">
+            <div>
+              <div class="cert-head">
+                <span class="cert-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 15a6 6 0 1 0 0-12 6 6 0 0 0 0 12z"/><path d="m8.21 13.89-1.21 8.11 5-3 5 3-1.21-8.12"/></svg></span>
+                <span class="cert-issuer">Tech Tip 24 · 2026</span>
+              </div>
+              <h3 class="cert-title">Data Analytics Using Power BI</h3>
+            </div>
+            <span class="cert-link-hint">Open certificate <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M7 7h10v10"/></svg></span>
+          </a>
+
+          <a href="https://drive.google.com/file/d/1AKRVQGS1TrLLKDWT2rR-pn8iI3SPnZ2N/view" class="glass-card tilt-card cert-card" style="--cert-accent: var(--cyan);" target="_blank" rel="noopener noreferrer">
+            <div>
+              <div class="cert-head">
+                <span class="cert-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg></span>
+                <span class="cert-issuer">HackerRank</span>
+              </div>
+              <h3 class="cert-title">SQL (Advanced)</h3>
+            </div>
+            <span class="cert-link-hint">Open certificate <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M7 7h10v10"/></svg></span>
+          </a>
+
+          <a href="https://drive.google.com/file/d/1X6j-qLwio61fuCx3gpH_4x4t9PChz8XL/view" class="glass-card tilt-card cert-card" style="--cert-accent: var(--cyan);" target="_blank" rel="noopener noreferrer">
+            <div>
+              <div class="cert-head">
+                <span class="cert-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg></span>
+                <span class="cert-issuer">HackerRank</span>
+              </div>
+              <h3 class="cert-title">SQL (Intermediate)</h3>
+            </div>
+            <span class="cert-link-hint">Open certificate <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M7 7h10v10"/></svg></span>
+          </a>
+
+          <a href="https://drive.google.com/file/d/1X6j-qLwio61fuCx3gpH_4x4t9PChz8XL/view" class="glass-card tilt-card cert-card" style="--cert-accent: var(--cyan);" target="_blank" rel="noopener noreferrer">
+            <div>
+              <div class="cert-head">
+                <span class="cert-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg></span>
+                <span class="cert-issuer">HackerRank</span>
+              </div>
+              <h3 class="cert-title">SQL (Basic)</h3>
+            </div>
+            <span class="cert-link-hint">Open certificate <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M7 7h10v10"/></svg></span>
+          </a>
+
+          <a href="https://drive.google.com/file/d/1nlAy8K4egpMyu_iR2OHOokG-qm-jd9Yu/view" class="glass-card tilt-card cert-card" style="--cert-accent: var(--mint);" target="_blank" rel="noopener noreferrer">
+            <div>
+              <div class="cert-head">
+                <span class="cert-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg></span>
+                <span class="cert-issuer">HackerRank</span>
+              </div>
+              <h3 class="cert-title">Python (Basic)</h3>
+            </div>
+            <span class="cert-link-hint">Open certificate <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M7 7h10v10"/></svg></span>
+          </a>
+
+          <a href="https://drive.google.com/file/d/11CsI10I6Q-PsxLZA4I3Ah_vSoO7DhDDZ/view" class="glass-card tilt-card cert-card" style="--cert-accent: var(--violet-text);" target="_blank" rel="noopener noreferrer">
+            <div>
+              <div class="cert-head">
+                <span class="cert-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l1.9 5.8H20l-4.9 3.6 1.9 5.8L12 14.6 7 18.2l1.9-5.8L4 8.8h6.1z"/></svg></span>
+                <span class="cert-issuer">be10x</span>
+              </div>
+              <h3 class="cert-title">AI Tools Claude Workshop</h3>
+            </div>
+            <span class="cert-link-hint">Open certificate <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M7 7h10v10"/></svg></span>
+          </a>
+
+          <a href="https://drive.google.com/file/d/1CM2hCjLrvFGRIeIGwMh_kPm4DHMx6jai/view" class="glass-card tilt-card cert-card" style="--cert-accent: var(--pink);" target="_blank" rel="noopener noreferrer">
+            <div>
+              <div class="cert-head">
+                <span class="cert-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3v18h18"/><path d="m19 9-5 5-4-4-3 3"/></svg></span>
+                <span class="cert-issuer">Certificate</span>
+              </div>
+              <h3 class="cert-title">Data Analytics with Artificial Intelligence</h3>
+            </div>
+            <span class="cert-link-hint">Open certificate <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M7 7h10v10"/></svg></span>
+          </a>
+
+          <a href="https://drive.google.com/file/d/1beENNoSdfpL0A2WIPoHOH6uB9IdQk1n0/view" class="glass-card tilt-card cert-card" style="--cert-accent: var(--mint);" target="_blank" rel="noopener noreferrer">
+            <div>
+              <div class="cert-head">
+                <span class="cert-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2 2 7l10 5 10-5-10-5z"/><path d="m2 17 10 5 10-5"/><path d="m2 12 10 5 10-5"/></svg></span>
+                <span class="cert-issuer">Internship Program</span>
+              </div>
+              <h3 class="cert-title">MERN (Full Stack Internship Program)</h3>
+            </div>
+            <span class="cert-link-hint">Open certificate <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M7 7h10v10"/></svg></span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== EDUCATION ==================== -->
+    <section id="education" class="section reveal">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Academic Background</span>
+          <h2><span class="gradient-text">Education</span></h2>
+        </div>
+
+        <div class="edu-grid">
+          <article class="glass-card tilt-card edu-card" style="--edu-accent: var(--mint);">
+            <span class="edu-score">CGPA 7.80</span>
+            <h3 class="edu-school">Vellore Institute of Technology, Vellore, Tamil Nadu</h3>
+            <p class="edu-degree">B.Tech in Computer Science and Engineering</p>
+            <p class="edu-meta">September 2020 to May 2024</p>
+          </article>
+
+          <article class="glass-card tilt-card edu-card" style="--edu-accent: var(--amber);">
+            <span class="edu-score">90.0%</span>
+            <h3 class="edu-school">RamaKrishna Mission Vidyapith, Deoghar, Jharkhand</h3>
+            <p class="edu-degree">Senior Secondary (XII), CBSE</p>
+            <p class="edu-meta">April 2018 to March 2020</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CONTACT ==================== -->
+    <section id="contact" class="section reveal">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Get In Touch</span>
+          <h2>Contact <span class="gradient-text">Kshitij</span></h2>
+          <p class="section-lead">Reach out directly by email, phone, LinkedIn or GitHub. Based in Bangalore, India.</p>
+        </div>
+
+        <div class="contact-grid">
+          <a href="mailto:kshitijshankar6@gmail.com" class="glass-card tilt-card contact-card" style="--contact-accent: var(--cyan);">
+            <span class="contact-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="4" width="20" height="16" rx="2" />
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+              </svg>
+            </span>
+            <div>
+              <p class="contact-label">Email</p>
+              <p class="contact-value">kshitijshankar6@gmail.com</p>
+            </div>
+          </a>
+
+          <a href="tel:+918207737543" class="glass-card tilt-card contact-card" style="--contact-accent: var(--mint);">
+            <span class="contact-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+              </svg>
+            </span>
+            <div>
+              <p class="contact-label">Phone</p>
+              <p class="contact-value">+91-8207737543</p>
+            </div>
+          </a>
+
+          <a href="https://www.linkedin.com/in/kshitij-shankar-98a224203/" class="glass-card tilt-card contact-card" style="--contact-accent: var(--violet-text);" target="_blank" rel="noopener noreferrer">
+            <span class="contact-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z" />
+              </svg>
+            </span>
+            <div>
+              <p class="contact-label">LinkedIn</p>
+              <p class="contact-value">Connect on LinkedIn</p>
+            </div>
+          </a>
+
+          <a href="https://github.com/kshitijshankar" class="glass-card tilt-card contact-card" style="--contact-accent: var(--pink);" target="_blank" rel="noopener noreferrer">
+            <span class="contact-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path d="M12 2C6.48 2 2 6.58 2 12.23c0 4.52 2.87 8.35 6.84 9.7.5.1.68-.22.68-.49 0-.24-.01-.88-.01-1.72-2.78.62-3.37-1.37-3.37-1.37-.45-1.18-1.11-1.5-1.11-1.5-.91-.64.07-.62.07-.62 1 .07 1.53 1.05 1.53 1.05.9 1.56 2.35 1.11 2.92.85.09-.66.35-1.11.63-1.37-2.22-.26-4.56-1.14-4.56-5.06 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.3.1-2.71 0 0 .84-.28 2.75 1.05a9.3 9.3 0 0 1 5 0c1.91-1.33 2.75-1.05 2.75-1.05.55 1.41.2 2.45.1 2.71.64.72 1.03 1.63 1.03 2.75 0 3.93-2.34 4.8-4.57 5.05.36.32.68.94.68 1.9 0 1.37-.01 2.48-.01 2.82 0 .27.18.6.69.49A10.22 10.22 0 0 0 22 12.23C22 6.58 17.52 2 12 2z" />
+              </svg>
+            </span>
+            <div>
+              <p class="contact-label">GitHub</p>
+              <p class="contact-value">github.com/kshitijshankar</p>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-copy">Kshitij Shankar · Data Analyst · Bangalore, India</p>
+      <div class="footer-links">
+        <a href="mailto:kshitijshankar6@gmail.com">Email</a>
+        <a href="tel:+918207737543">Phone</a>
+        <a href="https://www.linkedin.com/in/kshitij-shankar-98a224203/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://github.com/kshitijshankar" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="assets/Kshitij_Shankar_Resume.pdf" download>Resume</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <a href="#top" class="back-to-top" aria-label="Back to top">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="m18 15-6-6-6 6" />
+    </svg>
+  </a>
+</body>
+</html>

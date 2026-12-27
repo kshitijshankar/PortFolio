@@ -1,0 +1,272 @@
+/* ==========================================================================
+   Data Aurora — Base Tokens, Reset, Typography & Theme Switching
+   Zero JavaScript · WCAG AA Contrast · Dark Default + Light Toggle
+   ========================================================================== */
+
+:root {
+  color-scheme: dark;
+
+  /* Core Data Aurora palette (Dark theme — default) */
+  --bg: #0B1020;
+  --surface: #141B34;
+  --surface-elevated: #1B2444;
+  --surface-glass: rgba(20, 27, 52, 0.72);
+  --surface-glass-strong: rgba(15, 22, 44, 0.86);
+  --text: #EEF2FF;
+  --muted: #A5B0CF;
+
+  --violet: #7C5CFF;
+  --violet-text: #A794FF;
+  --cyan: #22D3EE;
+  --pink: #FF5CA8;
+  --amber: #FFC857;
+  --mint: #34D399;
+
+  /* Accessible ink colors for filled gradient & badge buttons */
+  --on-gradient: #0B1020;
+  --btn-gradient: linear-gradient(120deg, #957BFF 0%, #22D3EE 52%, #FF78B7 100%);
+  --gradient-main: linear-gradient(120deg, var(--violet) 0%, var(--cyan) 50%, var(--pink) 100%);
+  --gradient-border: linear-gradient(135deg, rgba(124, 92, 255, 0.65), rgba(34, 211, 238, 0.55), rgba(255, 92, 168, 0.55));
+  --border-subtle: rgba(165, 176, 207, 0.18);
+  --grid-line: rgba(34, 211, 238, 0.16);
+  --grid-line-alt: rgba(124, 92, 255, 0.18);
+  --horizon-glow: rgba(34, 211, 238, 0.34);
+  --beam-opacity: 0.22;
+  --stream-opacity: 0.45;
+  --chip-bg: rgba(124, 92, 255, 0.14);
+  --chip-border: rgba(124, 92, 255, 0.34);
+  --ring-track: rgba(165, 176, 207, 0.16);
+  --shadow-card: 0 18px 45px rgba(4, 8, 22, 0.45);
+  --shadow-glow-violet: 0 12px 34px rgba(124, 92, 255, 0.24);
+  --shadow-glow-cyan: 0 12px 34px rgba(34, 211, 238, 0.22);
+  --shadow-glow-pink: 0 12px 34px rgba(255, 92, 168, 0.22);
+  --shadow-glow-amber: 0 12px 34px rgba(255, 200, 87, 0.2);
+  --shadow-glow-mint: 0 12px 34px rgba(52, 211, 153, 0.2);
+  --aurora-opacity: 0.56;
+  --particle-opacity: 0.92;
+  --geo-opacity: 0.85;
+  --cube-bg: rgba(14, 20, 42, 0.36);
+  --dot-active: #34D399;
+  --dot-paused: #FFC857;
+  --tooltip-bg: #1B2444;
+  --tooltip-text: #EEF2FF;
+  --focus-ring: #22D3EE;
+
+  /* Category accent aliases */
+  --cat-powerbi: var(--amber);
+  --cat-sql: var(--cyan);
+  --cat-python: var(--mint);
+  --cat-web: var(--pink);
+  --cat-r: var(--violet-text);
+  --cat-cpp: #FF9F43;
+
+  /* Typography */
+  --font-display: "Space Grotesk", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-body: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  /* Scale & spacing */
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 22px;
+  --radius-pill: 999px;
+  --container-max: 1200px;
+  --header-height: 74px;
+  --space-section: clamp(4rem, 7vw, 6.25rem);
+
+  /* Animation factor fallback for browsers without @property */
+  --ring-factor: 1;
+}
+
+/* Light theme via CSS-only checkbox + :has() */
+html:has(#theme-toggle:checked) {
+  color-scheme: light;
+
+  --bg: #F6F7FF;
+  --surface: #FFFFFF;
+  --surface-elevated: #ECEFFF;
+  --surface-glass: rgba(255, 255, 255, 0.78);
+  --surface-glass-strong: rgba(246, 247, 255, 0.9);
+  --text: #141B34;
+  --muted: #4C5678;
+
+  --violet: #5B3FD9;
+  --violet-text: #5B3FD9;
+  --cyan: #0E7490;
+  --pink: #BE185D;
+  --amber: #92600A;
+  --mint: #047857;
+
+  --on-gradient: #FFFFFF;
+  --btn-gradient: linear-gradient(120deg, #5B3FD9 0%, #0E7490 52%, #BE185D 100%);
+  --gradient-border: linear-gradient(135deg, rgba(91, 63, 217, 0.45), rgba(14, 116, 144, 0.42), rgba(190, 24, 93, 0.42));
+  --border-subtle: rgba(20, 27, 52, 0.14);
+  --grid-line: rgba(14, 116, 144, 0.13);
+  --grid-line-alt: rgba(91, 63, 217, 0.13);
+  --horizon-glow: rgba(91, 63, 217, 0.22);
+  --beam-opacity: 0.14;
+  --stream-opacity: 0.32;
+  --chip-bg: rgba(91, 63, 217, 0.08);
+  --chip-border: rgba(91, 63, 217, 0.25);
+  --ring-track: rgba(20, 27, 52, 0.12);
+  --shadow-card: 0 14px 36px rgba(20, 27, 52, 0.09);
+  --shadow-glow-violet: 0 12px 30px rgba(91, 63, 217, 0.18);
+  --shadow-glow-cyan: 0 12px 30px rgba(14, 116, 144, 0.16);
+  --shadow-glow-pink: 0 12px 30px rgba(190, 24, 93, 0.16);
+  --shadow-glow-amber: 0 12px 30px rgba(146, 96, 10, 0.16);
+  --shadow-glow-mint: 0 12px 30px rgba(4, 120, 87, 0.16);
+  --aurora-opacity: 0.34;
+  --particle-opacity: 0.55;
+  --geo-opacity: 0.52;
+  --cube-bg: rgba(255, 255, 255, 0.48);
+  --dot-active: #047857;
+  --dot-paused: #92600A;
+  --tooltip-bg: #141B34;
+  --tooltip-text: #F6F7FF;
+  --focus-ring: #5B3FD9;
+
+  --cat-cpp: #B45309;
+}
+
+/* Modern Reset */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: calc(var(--header-height) + 1rem);
+  -webkit-text-size-adjust: 100%;
+  background-color: var(--bg);
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: var(--font-body);
+  font-size: 1rem;
+  line-height: 1.65;
+  color: var(--text);
+  background-color: var(--bg);
+  overflow-x: clip;
+  transition: background-color 0.35s ease, color 0.35s ease;
+}
+
+img,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+
+a {
+  color: var(--cyan);
+  text-decoration: none;
+  transition: color 0.2s ease, opacity 0.2s ease;
+}
+
+a:hover {
+  color: var(--pink);
+}
+
+/* Logical Typography */
+h1,
+h2,
+h3,
+h4 {
+  margin: 0;
+  font-family: var(--font-display);
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  color: var(--text);
+}
+
+h1 {
+  font-size: clamp(2.5rem, 6vw, 4.35rem);
+}
+
+h2 {
+  font-size: clamp(1.85rem, 3.6vw, 2.75rem);
+}
+
+h3 {
+  font-size: clamp(1.15rem, 1.8vw, 1.38rem);
+}
+
+p {
+  margin: 0;
+  color: var(--muted);
+}
+
+ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.mono {
+  font-family: var(--font-mono);
+}
+
+.gradient-text {
+  background: var(--gradient-main);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Accessible focus styles */
+:focus-visible {
+  outline: 2.5px solid var(--focus-ring);
+  outline-offset: 3px;
+  border-radius: 6px;
+}
+
+/* Screen-reader only utility (stays keyboard-focusable for hidden inputs) */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* Skip link for keyboard users */
+.skip-link {
+  position: fixed;
+  top: 0.75rem;
+  left: 0.75rem;
+  z-index: 200;
+  padding: 0.65rem 1.1rem;
+  background: var(--btn-gradient);
+  color: var(--on-gradient);
+  font-family: var(--font-display);
+  font-weight: 700;
+  border-radius: var(--radius-pill);
+  transform: translateY(-180%);
+  transition: transform 0.2s ease;
+}
+
+.skip-link:focus-visible {
+  transform: translateY(0);
+}
+
+/* Selection styling */
+::selection {
+  background: var(--violet);
+  color: #FFFFFF;
+}
